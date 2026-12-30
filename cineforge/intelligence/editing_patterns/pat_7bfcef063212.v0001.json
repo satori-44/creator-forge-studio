@@ -1,0 +1,77 @@
+{
+  "entity_id": "pat_7bfcef063212",
+  "category": "editing_patterns",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:35Z",
+  "content_sha256": "4a6c0fc79ede8854ad1333ba114b99c882cf58d09886882bb0a2fe6ead2ac7fb",
+  "data": {
+    "pattern_id": "pat_7bfcef063212",
+    "pattern_name": "Resonant Ending Hold",
+    "description": "Hold the closing shot for at least 1.5 seconds so emotional and narrative payoff lands instead of cutting abruptly.",
+    "category": "ending_structure",
+    "classification": "repeated",
+    "supporting_references": [
+      "vid_emg_003",
+      "vid_exc_001",
+      "vid_exc_002",
+      "vid_exp_008",
+      "vid_ord_004"
+    ],
+    "independent_creator_count": 3,
+    "observation_timestamps": [
+      {
+        "video_id": "vid_exc_001",
+        "shot_id": "shot_b6311a2ccc78",
+        "segment_id": "seg_0659edfab24f",
+        "start_sec": 11.5,
+        "end_sec": 14.0
+      },
+      {
+        "video_id": "vid_exc_002",
+        "shot_id": "shot_63e07b856a4c",
+        "segment_id": "seg_18a03c085278",
+        "start_sec": 12.0,
+        "end_sec": 15.0
+      },
+      {
+        "video_id": "vid_emg_003",
+        "shot_id": "shot_1fd9f27f6a5d",
+        "segment_id": "seg_90150554728f",
+        "start_sec": 9.5,
+        "end_sec": 12.0
+      },
+      {
+        "video_id": "vid_ord_004",
+        "shot_id": "shot_eaf21e68b0d7",
+        "segment_id": "seg_821b04496a68",
+        "start_sec": 10.0,
+        "end_sec": 12.0
+      },
+      {
+        "video_id": "vid_exp_008",
+        "shot_id": "shot_1a262f1476f4",
+        "segment_id": "seg_79fa61e2d3ca",
+        "start_sec": 10.5,
+        "end_sec": 13.0
+      }
+    ],
+    "comparative_stats": {
+      "exceptional_rate": 1.0,
+      "ordinary_rate": 0.5,
+      "weak_rate": 0.0,
+      "discriminative_lift": 1.0
+    },
+    "audience_evidence": [
+      "creative_appreciation:beat_synchronization (n=3)",
+      "audience_behavior_signals:replay_intention (n=3)",
+      "narrative_response:emotional_payoff (n=3)",
+      "emotional_response:admiration (n=2)",
+      "emotional_response:satisfaction (n=2)"
+    ],
+    "exceptions": [
+      "Audience negative feedback observed alongside pattern: poor_pacing (n=2)."
+    ],
+    "confidence": 0.95,
+    "validation_status": "OBSERVED"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "entity_id": "vid_emg_003",
+  "category": "reference_catalog",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "a522b956253ebc32a2593635eba3967ad600204057d846fb95d2430bfe80ef0d",
+  "data": {
+    "video_id": "vid_emg_003",
+    "creator_id": "cr_nova_velocity",
+    "platform": "tiktok",
+    "source_url": "https://www.tiktok.com/@nova.velocity/video/7400000003",
+    "title": "The Batman — Villain & Hero Contrast Phonk Edit",
+    "description": "Emerging creator with tight beat sync and pre-drop hold.",
+    "niche": "villain edits",
+    "cohort": "emerging_creator",
+    "duration_seconds": 12.0,
+    "music_title": "Midnight Phonk",
+    "music_genre": "phonk",
+    "sound_id": "snd_midnight_phonk",
+    "source_movie": "The Batman",
+    "hashtags": [
+      "villainedit",
+      "phonkedit",
+      "beatsync"
+    ],
+    "published_at": "2026-11-15T14:00:00Z",
+    "discovered_at": "2026-12-15T05:04:34Z",
+    "local_media_path": null,
+    "media_sha256": null,
+    "provenance": {
+      "source_provider": "manual_reference_submission",
+      "acquisition_mode": "metadata_only",
+      "permission_status": "metadata_only",
+      "permission_reason": "Media download requires explicit authorization (license, owner consent, or approved research grant); falling back to metadata_only.",
+      "license_notes": "",
+      "retrieved_at": "2026-12-15T05:04:34Z"
+    }
+  }
+}

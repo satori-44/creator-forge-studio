@@ -1,0 +1,556 @@
+{
+  "session_id": "ttsess_b1ca26638292",
+  "started_at": "2026-12-15T06:24:14Z",
+  "completed_at": "2026-12-15T06:26:52Z",
+  "library_root": "cineforge\\intelligence\\tiktok_research",
+  "1_newly_discovered_videos": [
+    {
+      "reference_id": "ttref_cc2712184e93",
+      "platform_video_id": "7683259448147660064",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7683259448147660064",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "The beauty of The Greatest Showman #thegreatestshowman #edit #movie #thisisme #musical ",
+      "hashtags": [
+        "thegreatestshowman",
+        "edit",
+        "movie",
+        "thisisme",
+        "musical"
+      ],
+      "source_movie": "The Greatest Showman",
+      "soundtrack": "This Is Me",
+      "duration": 41.0,
+      "published_at": "2026-09-08T20:10:45Z",
+      "discovered_at": "2026-12-15T06:25:05Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:25:05Z",
+        "video_age_days": 97.43,
+        "views": 4500000,
+        "likes": 453100,
+        "comments": 578,
+        "shares": 30700,
+        "saves": 40695,
+        "relative_engagement_rate": 0.11668,
+        "share_rate": 0.00682,
+        "comment_rate": 0.00013,
+        "views_to_followers_ratio": 240.038
+      },
+      "editing_category": "musical_montage",
+      "storytelling_category": "general_cinematic_narrative",
+      "performance_tier": "average",
+      "preliminary_score": 37.85,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [],
+      "verified_facts": {
+        "platform_video_id": "7683259448147660064",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:25:05Z",
+        "raw_counts": {
+          "views": 4500000,
+          "likes": 453100,
+          "comments": 578,
+          "shares": 30700,
+          "saves": 40695
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 37.85,
+        "performance_tier": "average",
+        "inferred_editing_category": "musical_montage",
+        "inferred_storytelling_category": "general_cinematic_narrative",
+        "inferred_source_movie": "The Greatest Showman"
+      },
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "reference_id": "ttref_05e74e499683",
+      "platform_video_id": "7706582028216585505",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7706582028216585505",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "The Timeless beauty of Christmas in Disney movies✨🎥🍿🎄 #disney #olddisney #christmas #disneylove #snow ",
+      "hashtags": [
+        "disney",
+        "olddisney",
+        "christmas",
+        "disneylove",
+        "snow"
+      ],
+      "source_movie": null,
+      "soundtrack": "Have Yourself A Merry Little Christmas - Remastered 1999",
+      "duration": 55.0,
+      "published_at": "2026-11-10T16:34:23Z",
+      "discovered_at": "2026-12-15T06:25:31Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:25:31Z",
+        "video_age_days": 34.58,
+        "views": 239400,
+        "likes": 51100,
+        "comments": 169,
+        "shares": 5412,
+        "saves": 6068,
+        "relative_engagement_rate": 0.26211,
+        "share_rate": 0.02261,
+        "comment_rate": 0.00071,
+        "views_to_followers_ratio": 12.77
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "emotional_payoff",
+      "performance_tier": "exceptional",
+      "preliminary_score": 58.63,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [
+        "source_movie"
+      ],
+      "verified_facts": {
+        "platform_video_id": "7706582028216585505",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:25:31Z",
+        "raw_counts": {
+          "views": 239400,
+          "likes": 51100,
+          "comments": 169,
+          "shares": 5412,
+          "saves": 6068
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 58.63,
+        "performance_tier": "exceptional",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "emotional_payoff",
+        "inferred_source_movie": null
+      },
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "reference_id": "ttref_a1084aa51385",
+      "platform_video_id": "7609060565100530966",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7609060565100530966",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "Female Friendship in tv & movies🍿🎥 #friends #femalefriendship #friendship #girlhood #girls ",
+      "hashtags": [
+        "friends",
+        "femalefriendship",
+        "friendship",
+        "girlhood",
+        "girls"
+      ],
+      "source_movie": null,
+      "soundtrack": "audio originale",
+      "duration": 33.0,
+      "published_at": "2026-02-20T21:21:12Z",
+      "discovered_at": "2026-12-15T06:26:43Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:26:43Z",
+        "video_age_days": 297.38,
+        "views": 1800000,
+        "likes": 304000,
+        "comments": 263,
+        "shares": 59100,
+        "saves": 18839,
+        "relative_engagement_rate": 0.21233,
+        "share_rate": 0.03283,
+        "comment_rate": 0.00015,
+        "views_to_followers_ratio": 96.015
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "emotional_payoff",
+      "performance_tier": "exceptional",
+      "preliminary_score": 62.02,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [
+        "source_movie"
+      ],
+      "verified_facts": {
+        "platform_video_id": "7609060565100530966",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:26:43Z",
+        "raw_counts": {
+          "views": 1800000,
+          "likes": 304000,
+          "comments": 263,
+          "shares": 59100,
+          "saves": 18839
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 62.02,
+        "performance_tier": "exceptional",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "emotional_payoff",
+        "inferred_source_movie": null
+      },
+      "source_provider": "api_anything_tiktok"
+    }
+  ],
+  "2_newly_discovered_creators": [
+    {
+      "creator_id": "7047206487765107718",
+      "username": "valefilmscut",
+      "display_name": "vale🍒",
+      "bio": "Ex @valeria.lanti \nVideo Editor🎞️\nFilm Lover🎬\n📩 DMs open for commissions & collabs",
+      "profile_url": "https://www.tiktok.com/@valefilmscut",
+      "follower_count": 18747,
+      "published_video_count": 48,
+      "total_likes": 9014651,
+      "editing_niches": [
+        "cinematic_movie_edits",
+        "musical_montage"
+      ],
+      "recurring_techniques": [],
+      "distinctive_style": null,
+      "storytelling_characteristics": null,
+      "music_preferences": [
+        "Have Yourself A Merry Little Christmas - Remastered 1999",
+        "This Is Me",
+        "audio originale"
+      ],
+      "typical_audience_reactions": [],
+      "reference_video_ids": [
+        "ttref_05e74e499683",
+        "ttref_a1084aa51385",
+        "ttref_cc2712184e93"
+      ],
+      "consistency_score": null,
+      "research_notes": "Discovered via read-only api-anything public profile lookup.",
+      "missing_fields": [],
+      "observed_at": "2026-12-15T06:25:05Z",
+      "source_provider": "api_anything_tiktok"
+    }
+  ],
+  "3_highest_ranked_references": [
+    {
+      "reference_id": "ttref_a1084aa51385",
+      "platform_video_id": "7609060565100530966",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7609060565100530966",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "Female Friendship in tv & movies🍿🎥 #friends #femalefriendship #friendship #girlhood #girls ",
+      "hashtags": [
+        "friends",
+        "femalefriendship",
+        "friendship",
+        "girlhood",
+        "girls"
+      ],
+      "source_movie": null,
+      "soundtrack": "audio originale",
+      "duration": 33.0,
+      "published_at": "2026-02-20T21:21:12Z",
+      "discovered_at": "2026-12-15T06:26:43Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:26:43Z",
+        "video_age_days": 297.38,
+        "views": 1800000,
+        "likes": 304000,
+        "comments": 263,
+        "shares": 59100,
+        "saves": 18839,
+        "relative_engagement_rate": 0.21233,
+        "share_rate": 0.03283,
+        "comment_rate": 0.00015,
+        "views_to_followers_ratio": 96.015
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "emotional_payoff",
+      "performance_tier": "exceptional",
+      "preliminary_score": 62.02,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [
+        "source_movie"
+      ],
+      "verified_facts": {
+        "platform_video_id": "7609060565100530966",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:26:43Z",
+        "raw_counts": {
+          "views": 1800000,
+          "likes": 304000,
+          "comments": 263,
+          "shares": 59100,
+          "saves": 18839
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 62.02,
+        "performance_tier": "exceptional",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "emotional_payoff",
+        "inferred_source_movie": null
+      },
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "reference_id": "ttref_05e74e499683",
+      "platform_video_id": "7706582028216585505",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7706582028216585505",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "The Timeless beauty of Christmas in Disney movies✨🎥🍿🎄 #disney #olddisney #christmas #disneylove #snow ",
+      "hashtags": [
+        "disney",
+        "olddisney",
+        "christmas",
+        "disneylove",
+        "snow"
+      ],
+      "source_movie": null,
+      "soundtrack": "Have Yourself A Merry Little Christmas - Remastered 1999",
+      "duration": 55.0,
+      "published_at": "2026-11-10T16:34:23Z",
+      "discovered_at": "2026-12-15T06:25:31Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:25:31Z",
+        "video_age_days": 34.58,
+        "views": 239400,
+        "likes": 51100,
+        "comments": 169,
+        "shares": 5412,
+        "saves": 6068,
+        "relative_engagement_rate": 0.26211,
+        "share_rate": 0.02261,
+        "comment_rate": 0.00071,
+        "views_to_followers_ratio": 12.77
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "emotional_payoff",
+      "performance_tier": "exceptional",
+      "preliminary_score": 58.63,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [
+        "source_movie"
+      ],
+      "verified_facts": {
+        "platform_video_id": "7706582028216585505",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:25:31Z",
+        "raw_counts": {
+          "views": 239400,
+          "likes": 51100,
+          "comments": 169,
+          "shares": 5412,
+          "saves": 6068
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 58.63,
+        "performance_tier": "exceptional",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "emotional_payoff",
+        "inferred_source_movie": null
+      },
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "reference_id": "ttref_cc2712184e93",
+      "platform_video_id": "7683259448147660064",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7683259448147660064",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "The beauty of The Greatest Showman #thegreatestshowman #edit #movie #thisisme #musical ",
+      "hashtags": [
+        "thegreatestshowman",
+        "edit",
+        "movie",
+        "thisisme",
+        "musical"
+      ],
+      "source_movie": "The Greatest Showman",
+      "soundtrack": "This Is Me",
+      "duration": 41.0,
+      "published_at": "2026-09-08T20:10:45Z",
+      "discovered_at": "2026-12-15T06:25:05Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:25:05Z",
+        "video_age_days": 97.43,
+        "views": 4500000,
+        "likes": 453100,
+        "comments": 578,
+        "shares": 30700,
+        "saves": 40695,
+        "relative_engagement_rate": 0.11668,
+        "share_rate": 0.00682,
+        "comment_rate": 0.00013,
+        "views_to_followers_ratio": 240.038
+      },
+      "editing_category": "musical_montage",
+      "storytelling_category": "general_cinematic_narrative",
+      "performance_tier": "average",
+      "preliminary_score": 37.85,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [],
+      "verified_facts": {
+        "platform_video_id": "7683259448147660064",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:25:05Z",
+        "raw_counts": {
+          "views": 4500000,
+          "likes": 453100,
+          "comments": 578,
+          "shares": 30700,
+          "saves": 40695
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 37.85,
+        "performance_tier": "average",
+        "inferred_editing_category": "musical_montage",
+        "inferred_storytelling_category": "general_cinematic_narrative",
+        "inferred_source_movie": "The Greatest Showman"
+      },
+      "source_provider": "api_anything_tiktok"
+    }
+  ],
+  "4_average_performing_comparison_references": [
+    {
+      "reference_id": "ttref_cc2712184e93",
+      "platform_video_id": "7683259448147660064",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7683259448147660064",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "The beauty of The Greatest Showman #thegreatestshowman #edit #movie #thisisme #musical ",
+      "hashtags": [
+        "thegreatestshowman",
+        "edit",
+        "movie",
+        "thisisme",
+        "musical"
+      ],
+      "source_movie": "The Greatest Showman",
+      "soundtrack": "This Is Me",
+      "duration": 41.0,
+      "published_at": "2026-09-08T20:10:45Z",
+      "discovered_at": "2026-12-15T06:25:05Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:25:05Z",
+        "video_age_days": 97.43,
+        "views": 4500000,
+        "likes": 453100,
+        "comments": 578,
+        "shares": 30700,
+        "saves": 40695,
+        "relative_engagement_rate": 0.11668,
+        "share_rate": 0.00682,
+        "comment_rate": 0.00013,
+        "views_to_followers_ratio": 240.038
+      },
+      "editing_category": "musical_montage",
+      "storytelling_category": "general_cinematic_narrative",
+      "performance_tier": "average",
+      "preliminary_score": 37.85,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [],
+      "verified_facts": {
+        "platform_video_id": "7683259448147660064",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:25:05Z",
+        "raw_counts": {
+          "views": 4500000,
+          "likes": 453100,
+          "comments": 578,
+          "shares": 30700,
+          "saves": 40695
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 37.85,
+        "performance_tier": "average",
+        "inferred_editing_category": "musical_montage",
+        "inferred_storytelling_category": "general_cinematic_narrative",
+        "inferred_source_movie": "The Greatest Showman"
+      },
+      "source_provider": "api_anything_tiktok"
+    }
+  ],
+  "5_weak_performing_comparison_references": [],
+  "6_available_audience_insights": [],
+  "7_successfully_acquired_media": [],
+  "8_failed_or_restricted_acquisition_attempts": [
+    {
+      "reference_id": "ttref_cd4af1d1f2c5",
+      "source_url": "https://www.tiktok.com/@valefilmscut/video/7710293665658326305",
+      "acquisition_method": "api_anything",
+      "authorization_status": "metadata_only",
+      "download_status": "failed",
+      "file_location": null,
+      "media_sha256": null,
+      "error_details": "api-anything tiktok.getVideo failed: login page instead of content",
+      "timestamp": "2026-12-15T06:25:38Z"
+    },
+    {
+      "reference_id": "ttref_1cd9422f764a",
+      "source_url": "https://www.tiktok.com/@valefilmscut/video/7698901506052869409",
+      "acquisition_method": "api_anything",
+      "authorization_status": "metadata_only",
+      "download_status": "failed",
+      "file_location": null,
+      "media_sha256": null,
+      "error_details": "api-anything tiktok.getVideo failed: login page instead of content",
+      "timestamp": "2026-12-15T06:26:07Z"
+    }
+  ],
+  "9_videos_awaiting_deeper_analysis": [
+    "ttref_05e74e499683",
+    "ttref_a1084aa51385",
+    "ttref_cc2712184e93"
+  ],
+  "10_research_coverage_gaps": [
+    "Missing performance comparison tier: above_average",
+    "Missing performance comparison tier: weak",
+    "Missing performance comparison tier: modest_reach_high_craft",
+    "Missing performance comparison tier: popular_simple_editing",
+    "Unsearched queries in A. Cinematic movie edits (7 remaining)",
+    "Unsearched queries in B. Character-focused edits (8 remaining)",
+    "Unsearched queries in C. Editing techniques (11 remaining)",
+    "Unsearched queries in D. Music-specific edits (8 remaining)",
+    "Unsearched queries in E. Narrative-driven edits (8 remaining)"
+  ],
+  "11_suggested_new_search_queries": [
+    "Best movie edits",
+    "Villain edits",
+    "Velocity edits",
+    "Phonk movie edits",
+    "Movie edits with storytelling",
+    "The Greatest Showman beat sync storytelling edit",
+    "Velocity speed ramp cinematic movie edit",
+    "Phonk beat sync villain movie edit"
+  ]
+}

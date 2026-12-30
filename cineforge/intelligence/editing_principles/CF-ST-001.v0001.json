@@ -1,0 +1,41 @@
+{
+  "entity_id": "CF-ST-001",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "5be2c92497146f8f4b87bef0924c49589760e118385180440d43ceafe03a36ff",
+  "data": {
+    "principle_id": "CF-ST-001",
+    "version": 1,
+    "title": "Thesis-First Emotional Framing",
+    "technique": "Anchor every edit around a single explicit human thesis, contrast, or question rather than a loose clip montage.",
+    "purpose": "Give viewers a mental hook and emotional lens inside the first 2 seconds so every shot compounds meaning.",
+    "when_appropriate": "Character studies, villain/hero edits, thematic multi-film montages, and narrative tributes.",
+    "when_to_avoid": "Pure abstract visual/music experiments where deliberate ambiguity is the sole mood.",
+    "musical_conditions": "Universal across all music genres; thesis guides track selection.",
+    "storytelling_conditions": "Short-form 15-60s edits requiring instant narrative framing without exposition.",
+    "visual_conditions": "Shots visually rhyme with or prove the opening thesis.",
+    "supporting_audience_responses": [
+      "2.14%-3.28% share rates on @valefilmscut thematic edits",
+      "5,729 comments on @captainevenn thesis prompt"
+    ],
+    "observed_exceptions": [
+      "Pure visual awe reels (Aplucalypse Visuals Of Interstellar, 2.28M views) work without verbal thesis."
+    ],
+    "test_protocol": "A/B compare thesis-anchored opening vs unframed montage across unseen film pairs.",
+    "source_pattern_ids": [
+      "pat_foundational_thesis"
+    ],
+    "supporting_video_ids": [
+      "ttref_a1084aa51385",
+      "ttref_4500a1e2e2e8",
+      "ttref_3798a771912f"
+    ],
+    "independent_creator_count": 2,
+    "scope": "universal",
+    "validation_stage": "PROPOSED",
+    "benchmark_summary": null,
+    "created_at": "2026-12-15T06:49:37Z",
+    "updated_at": "2026-12-15T06:49:37Z"
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "reference_id": "ttref_5bb1939cba72",
+  "creator_username": "slaxeditz",
+  "platform_video_id": "7602097966136102164",
+  "video_url": "https://www.tiktok.com/@slaxeditz/video/7602097966136102164",
+  "analyzed_at": "2026-12-15T08:55:10Z",
+  "metrics_snapshot": {
+    "collected_at": "2026-12-15T07:39:51Z",
+    "video_age_days": 316.19,
+    "views": 12700000,
+    "likes": 675200,
+    "comments": 4019,
+    "shares": 30900,
+    "saves": null,
+    "relative_engagement_rate": 0.05591,
+    "share_rate": 0.00243,
+    "comment_rate": 0.00032,
+    "views_to_followers_ratio": 14.891
+  },
+  "stream_info": {
+    "duration_sec": 18.966667,
+    "fps": 30.0,
+    "width": 720,
+    "height": 720
+  },
+  "thumbnail_path": "cineforge/intelligence/tiktok_research/thumbnails/shot_5f41fe0c57f5.jpg",
+  "shot_analysis": {
+    "video_id": "ttref_5bb1939cba72",
+    "detector_backend": "ffmpeg_scdet",
+    "fps": 30.0,
+    "duration_seconds": 18.967,
+    "shot_count": 15,
+    "cut_count": 14,
+    "cuts_per_minute": 44.29,
+    "avg_shot_duration_sec": 1.264,
+    "median_shot_duration_sec": 0.666,
+    "min_shot_duration_sec": 0.033,
+    "max_shot_duration_sec": 7.333,
+    "shots": [
+      {
+        "shot_id": "shot_20c6e20c74b2",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 0,
+        "start_sec": 0.0,
+        "end_sec": 7.333,
+        "duration_sec": 7.333,
+        "start_frame": 0,
+        "end_frame": 220,
+        "transition_in": "opening",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_4b4b1fee4918",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 1,
+        "start_sec": 7.333,
+        "end_sec": 8.0,
+        "duration_sec": 0.667,
+        "start_frame": 220,
+        "end_frame": 240,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_77fd4fafc7a6",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 2,
+        "start_sec": 8.0,
+        "end_sec": 10.667,
+        "duration_sec": 2.667,
+        "start_frame": 240,
+        "end_frame": 320,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_dd724665c494",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 3,
+        "start_sec": 10.667,
+        "end_sec": 11.333,
+        "duration_sec": 0.666,
+        "start_frame": 320,
+        "end_frame": 340,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_dfb15be6c49f",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 4,
+        "start_sec": 11.333,
+        "end_sec": 11.7,
+        "duration_sec": 0.367,
+        "start_frame": 340,
+        "end_frame": 351,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_cca31e0f830d",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 5,
+        "start_sec": 11.7,
+        "end_sec": 11.967,
+        "duration_sec": 0.267,
+        "start_frame": 351,
+        "end_frame": 359,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_34857870549c",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 6,
+        "start_sec": 11.967,
+        "end_sec": 13.333,
+        "duration_sec": 1.366,
+        "start_frame": 359,
+        "end_frame": 400,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_5f41fe0c57f5",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 7,
+        "start_sec": 13.333,
+        "end_sec": 14.7,
+        "duration_sec": 1.367,
+        "start_frame": 400,
+        "end_frame": 441,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_75637c6a5f72",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 8,
+        "start_sec": 14.7,
+        "end_sec": 16.067,
+        "duration_sec": 1.367,
+        "start_frame": 441,
+        "end_frame": 482,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_5f047aa53314",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 9,
+        "start_sec": 16.067,
+        "end_sec": 16.733,
+        "duration_sec": 0.666,
+        "start_frame": 482,
+        "end_frame": 502,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_bda7700c3f99",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 10,
+        "start_sec": 16.733,
+        "end_sec": 17.367,
+        "duration_sec": 0.634,
+        "start_frame": 502,
+        "end_frame": 521,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_af29a3995e43",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 11,
+        "start_sec": 17.367,
+        "end_sec": 17.4,
+        "duration_sec": 0.033,
+        "start_frame": 521,
+        "end_frame": 522,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_54c0df6a8d6e",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 12,
+        "start_sec": 17.4,
+        "end_sec": 18.0,
+        "duration_sec": 0.6,
+        "start_frame": 522,
+        "end_frame": 540,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_8d9d92ae32f4",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 13,
+        "start_sec": 18.0,
+        "end_sec": 18.167,
+        "duration_sec": 0.167,
+        "start_frame": 540,
+        "end_frame": 545,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_2c9d579d2bb3",
+        "video_id": "ttref_5bb1939cba72",
+        "shot_index": 14,
+        "start_sec": 18.167,
+        "end_sec": 18.967,
+        "duration_sec": 0.8,
+        "start_frame": 545,
+        "end_frame": 569,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_20c6e20c74b2",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      }
+    ]
+  },
+  "audio_analysis": {
+    "video_id": "ttref_5bb1939cba72",
+    "audio_backend": "numpy_wav_rms",
+    "bpm": 92.45,
+    "duration_seconds": 18.922,
+    "beat_count": 22,
+    "beat_timestamps": [
+      0.65,
+      3.299,
+      4.648,
+      6.647,
+      7.796,
+      8.646,
+      9.296,
+      9.945,
+      10.445,
+      11.295,
+      11.795,
+      12.594,
+      13.144,
+      13.944,
+      14.593,
+      15.293,
+      15.793,
+      16.592,
+      17.092,
+      17.592,
+      17.942,
+      18.442
+    ],
+    "drop_timestamps": [
+      4.648,
+      9.995,
+      15.293,
+      17.942
+    ],
+    "cut_count": 14,
+    "beat_aligned_cut_count": 4,
+    "beat_sync_ratio": 0.2857,
+    "musical_sync_score": 46.43,
+    "drop_anticipation_observed": false,
+    "drop_alignment_details": [
+      {
+        "drop_timestamp_sec": 4.648,
+        "preceding_shot_duration_sec": 7.333,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      },
+      {
+        "drop_timestamp_sec": 9.995,
+        "preceding_shot_duration_sec": 2.667,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      },
+      {
+        "drop_timestamp_sec": 15.293,
+        "preceding_shot_duration_sec": 1.367,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      },
+      {
+        "drop_timestamp_sec": 17.942,
+        "preceding_shot_duration_sec": 0.6,
+        "post_drop_shot_duration_sec": 0.167,
+        "cut_aligned_to_drop": true,
+        "anticipation_hold_detected": false
+      }
+    ]
+  },
+  "visual_analysis": {
+    "video_id": "ttref_5bb1939cba72",
+    "creator_id": "slaxeditz",
+    "niche": "cinematic_movie_edits",
+    "cohort": "exceptional",
+    "duration_seconds": 18.967,
+    "opening_hook": {
+      "first_shot_duration_sec": 7.333,
+      "first_major_visual_event_sec": 7.333,
+      "hook_type": "slow_establishing_hook"
+    },
+    "pacing_profile": {
+      "shot_count": 15,
+      "cuts_per_minute": 44.29,
+      "avg_shot_duration_sec": 1.264,
+      "pacing_stddev_sec": 1.741,
+      "fast_shot_count": 6,
+      "emotional_hold_count": 2
+    },
+    "visual_treatment": {
+      "color_treatment": "unspecified",
+      "typography": "none",
+      "non_hard_transition_count": 0,
+      "speed_ramp_shot_count": 0
+    },
+    "ending_structure": {
+      "ending_shot_duration_sec": 0.8,
+      "ending_type": "abrupt_cut"
+    },
+    "videorag_segment_ids": [
+      "seg_20c6e20c74b2"
+    ],
+    "observed_techniques": [
+      {
+        "technique_key": "high_energy_micro_cuts",
+        "description": "Cluster of short shots (<=0.65s) accelerating perceived kinetic energy.",
+        "start_sec": 11.333,
+        "end_sec": 18.167,
+        "shot_id": "shot_dfb15be6c49f",
+        "segment_id": "seg_20c6e20c74b2"
+      },
+      {
+        "technique_key": "dynamic_pacing_contrast",
+        "description": "Deliberate contrast between sustained emotional shots (>=1.6s) and rapid kinetic cuts (<=0.65s).",
+        "start_sec": 0.0,
+        "end_sec": 18.167,
+        "shot_id": "shot_20c6e20c74b2",
+        "segment_id": "seg_20c6e20c74b2"
+      }
+    ],
+    "inferred_intentions": [
+      {
+        "intention": "balance_emotional_legibility_with_kinetic_impact",
+        "basis": "dynamic_pacing_contrast",
+        "confidence": 0.74
+      }
+    ],
+    "distinction_note": "observed_techniques are directly measured; inferred_intentions are interpretive hypotheses."
+  },
+  "videorag_index": {
+    "video_id": "ttref_5bb1939cba72",
+    "encoder_name": "siglip-so400m-apache2",
+    "commercial_mode": true,
+    "segment_duration_sec": 30.0,
+    "segment_count": 1,
+    "segments": [
+      {
+        "segment_id": "seg_20c6e20c74b2",
+        "video_id": "ttref_5bb1939cba72",
+        "segment_index": 0,
+        "start_sec": 0.0,
+        "end_sec": 18.967,
+        "rough_sample_timestamps": [
+          0.0,
+          4.74,
+          9.48,
+          14.23
+        ],
+        "fine_sample_timestamps": [
+          0.0,
+          1.9,
+          3.79,
+          5.69,
+          7.59,
+          9.48,
+          11.38,
+          13.28,
+          15.17,
+          17.07
+        ],
+        "visual_description": "Contextual segment 1/1 of 'Bro found the Coldest bankai 🧊 🥶 || Rukia edit 🔥 || SONG: MONTAGEM TENTANA (Super Slowed) || #viral #rukia #rukiaedit #bleach #edit': Bro found the Coldest bankai 🧊 🥶 || Rukia edit 🔥 || SONG: MONTAGEM TENTANA (Super Slowed) || #viral #rukia #rukiaedit #bleach #edit",
+        "transcript": "",
+        "entities": [
+          "found",
+          "Coldest",
+          "bankai",
+          "Rukia",
+          "SONG",
+          "MONTAGEM",
+          "TENTANA",
+          "Super"
+        ],
+        "emotional_beat": "complete_arc"
+      }
+    ]
+  }
+}

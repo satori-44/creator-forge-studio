@@ -1,0 +1,39 @@
+{
+  "entity_id": "vid_exc_002",
+  "category": "reference_catalog",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "5a9253e4f49b46111f82ed3ac3e5ae473d9256c5b9e838c7d1e724de6d0c3f8f",
+  "data": {
+    "video_id": "vid_exc_002",
+    "creator_id": "cr_vesper_frames",
+    "platform": "tiktok",
+    "source_url": "https://www.tiktok.com/@vesper.frames/video/7400000002",
+    "title": "Blade Runner 2049 — Emotional Storytelling Edit",
+    "description": "Snowfall anticipation hold into beat drop, calm emotional resolution.",
+    "niche": "emotional movie edits",
+    "cohort": "exceptional",
+    "duration_seconds": 15.0,
+    "music_title": "Shadow Pulse",
+    "music_genre": "atmospheric_synth",
+    "sound_id": "snd_shadow_pulse",
+    "source_movie": "Blade Runner 2049",
+    "hashtags": [
+      "emotionaledit",
+      "storytellingedit",
+      "bladerunner"
+    ],
+    "published_at": "2026-11-12T20:00:00Z",
+    "discovered_at": "2026-12-15T05:04:34Z",
+    "local_media_path": null,
+    "media_sha256": null,
+    "provenance": {
+      "source_provider": "manual_reference_submission",
+      "acquisition_mode": "metadata_only",
+      "permission_status": "metadata_only",
+      "permission_reason": "Media download requires explicit authorization (license, owner consent, or approved research grant); falling back to metadata_only.",
+      "license_notes": "",
+      "retrieved_at": "2026-12-15T05:04:34Z"
+    }
+  }
+}

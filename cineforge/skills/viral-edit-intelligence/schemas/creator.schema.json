@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cineforge.ai/schemas/creator.schema.json",
+  "title": "CINEFORGE Creator Profile",
+  "type": "object",
+  "required": [
+    "creator_id",
+    "platform",
+    "username",
+    "profile_url",
+    "niches",
+    "known_video_ids",
+    "observation_date",
+    "source_provider"
+  ],
+  "properties": {
+    "creator_id": { "type": "string", "minLength": 2 },
+    "platform": { "type": "string", "enum": ["tiktok", "youtube", "instagram", "manual", "other"] },
+    "username": { "type": "string", "minLength": 1 },
+    "display_name": { "type": "string" },
+    "profile_url": { "type": "string", "pattern": "^(https?://|local://)" },
+    "bio": { "type": "string" },
+    "follower_count": { "type": ["integer", "null"], "minimum": 0 },
+    "niches": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "known_video_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2 },
+      "uniqueItems": true
+    },
+    "recurring_style_tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "consistency_score": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+    "creator_rank": { "type": ["integer", "null"], "minimum": 1 },
+    "evidence_appearances": { "type": "integer", "minimum": 1 },
+    "observation_date": { "type": "string", "minLength": 10 },
+    "source_provider": { "type": "string", "minLength": 2 }
+  },
+  "additionalProperties": false
+}

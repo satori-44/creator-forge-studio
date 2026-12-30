@@ -1,0 +1,43 @@
+{
+  "entity_id": "CF-PA-001",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "75b6805723b324e648f7c6ff3e769b6f4cae658d886adc81160fdba48652a041",
+  "data": {
+    "principle_id": "CF-PA-001",
+    "version": 1,
+    "title": "Match Runtime Architecture to Audience Goal (14-17s Kinetic vs 33-55s Emotional)",
+    "technique": "Use 14-17s tight runtimes for save/replay kinetic impact edits and 33-55s runtimes for share-led emotional/thematic edits.",
+    "purpose": "Align runtime with viewer psychology instead of stretching one-drop ideas or rushing emotional arcs.",
+    "when_appropriate": "During Creative Director pre-edit planning before cutting.",
+    "when_to_avoid": "Never cut off a natural musical phrase artificially just to hit an exact second count.",
+    "musical_conditions": "Single-drop tracks suit 14-20s; multi-phrase orchestral/vocal tracks suit 30-60s.",
+    "storytelling_conditions": "Kinetic shock vs cumulative nostalgia/identity resonance.",
+    "visual_conditions": "Dense impact clips for short form; breathing shots and thematic accumulation for longer form.",
+    "supporting_audience_responses": [
+      "3.0x-8.1x save-to-share on 14-17s edits (@dxntvx, @appleuser775372558, @captainevenn)",
+      "2.14%-3.28% share rate on 33-55s edits (@valefilmscut)"
+    ],
+    "observed_exceptions": [
+      "Long-form YouTube cinema tributes (76s-109s) succeed on widescreen platforms."
+    ],
+    "test_protocol": "Benchmark 16s vs 40s cuts of identical movie-music material across kinetic and emotional genres.",
+    "source_pattern_ids": [
+      "pat_foundational_runtime_split"
+    ],
+    "supporting_video_ids": [
+      "ttref_2850fcc781b8",
+      "ttref_36495350c1ce",
+      "ttref_3798a771912f",
+      "ttref_a1084aa51385",
+      "ttref_05e74e499683"
+    ],
+    "independent_creator_count": 4,
+    "scope": "universal",
+    "validation_stage": "PROPOSED",
+    "benchmark_summary": null,
+    "created_at": "2026-12-15T06:49:37Z",
+    "updated_at": "2026-12-15T06:49:37Z"
+  }
+}

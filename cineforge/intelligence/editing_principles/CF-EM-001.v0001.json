@@ -1,0 +1,40 @@
+{
+  "entity_id": "CF-EM-001",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "6c6ffdb8ddde3d003ab91e7f3931016fa1befc88ff015d1ddd1015ee4dca038d",
+  "data": {
+    "principle_id": "CF-EM-001",
+    "version": 1,
+    "title": "Identity Resonance Drives Shares; Spectacle Drives Views",
+    "technique": "Prioritize personal emotional recognition and shared cultural memory over pure spectacle when optimizing for deep engagement.",
+    "purpose": "Convert passive viewers into active sharers rather than chasing low-engagement broad impressions.",
+    "when_appropriate": "Emotional, nostalgic, friendship, tragedy, romance, and character-empathy edits.",
+    "when_to_avoid": "Pure action/technical showcase reels where adrenaline or awe is the sole goal.",
+    "musical_conditions": "Emotionally iconic melodies, vocal swells, or nostalgic classics.",
+    "storytelling_conditions": "Relatable human truths (friendship, nostalgia, duality, sacrifice).",
+    "visual_conditions": "Expressive human interaction and unobstructed facial framing.",
+    "supporting_audience_responses": [
+      "Same-creator controlled comparison (@valefilmscut): 26.2% engagement / 3.28% share rate vs 11.7% / 0.68% on 4.5M spectacle edit"
+    ],
+    "observed_exceptions": [
+      "Rare crossover hits achieve both broad spectacle reach and deep identity resonance."
+    ],
+    "test_protocol": "Compare identity-anchored scene selection vs pure spectacle shots on unseen film pairings.",
+    "source_pattern_ids": [
+      "pat_foundational_identity_resonance"
+    ],
+    "supporting_video_ids": [
+      "ttref_a1084aa51385",
+      "ttref_05e74e499683",
+      "ttref_cc2712184e93"
+    ],
+    "independent_creator_count": 2,
+    "scope": "genre_specific",
+    "validation_stage": "PROPOSED",
+    "benchmark_summary": null,
+    "created_at": "2026-12-15T06:49:37Z",
+    "updated_at": "2026-12-15T06:49:37Z"
+  }
+}

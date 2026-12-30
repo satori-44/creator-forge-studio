@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clipforge — YouTube to social clips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">▶</div>
+        <div>
+          <div class="brand-name">CLIPFORGE</div>
+          <div class="brand-tag">yt-dlp · Clips AI · Postiz</div>
+        </div>
+      </div>
+      <div class="capabilities" id="capabilities"></div>
+    </header>
+
+    <main class="layout">
+      <div class="main-col">
+        <!-- STEP 1 -->
+        <section class="card">
+          <div class="step-head">
+            <span class="step-num">01</span>
+            <div>
+              <h2>Source video</h2>
+              <p>Paste a YouTube URL. The source is downloaded locally with yt-dlp.</p>
+            </div>
+          </div>
+
+          <div class="source-row">
+            <input id="videoUrl" class="input" type="url" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off" />
+            <button id="fetchInfo" class="btn btn-ghost">Fetch info</button>
+          </div>
+
+          <div id="videoInfo" class="video-info hidden">
+            <img id="videoThumb" alt="" />
+            <div class="video-meta">
+              <div class="video-title" id="videoTitle"></div>
+              <div class="video-sub" id="videoSub"></div>
+            </div>
+          </div>
+          <div id="sourceError" class="inline-error hidden"></div>
+
+          <div class="options-grid">
+            <label class="field">
+              <span>Clip engine</span>
+              <select id="engine" class="input">
+                <option value="auto">Auto (best available)</option>
+                <option value="clipsai">Clips AI — transcript topic splits</option>
+                <option value="local">Fast local — pause detection</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Min length (sec)</span>
+              <input id="minLength" class="input" type="number" min="5" max="300" value="20" />
+            </label>
+            <label class="field">
+              <span>Max length (sec)</span>
+              <input id="maxLength" class="input" type="number" min="10" max="600" value="60" />
+            </label>
+            <label class="field">
+              <span>Max clips</span>
+              <input id="maxClips" class="input" type="number" min="1" max="30" value="8" />
+            </label>
+            <label class="field">
+              <span>Max source quality</span>
+              <select id="quality" class="input">
+                <option value="360">360p — fastest</option>
+                <option value="720" selected>720p — balanced</option>
+                <option value="1080">1080p — best</option>
+              </select>
+            </label>
+            <label class="field toggle-field">
+              <span>Vertical 9:16 clips</span>
+              <label class="switch"><input id="vertical" type="checkbox" /><i></i></label>
+            </label>
+          </div>
+
+          <div id="resizeRow" class="resize-row hidden">
+            <label class="switch"><input id="speakerAware" type="checkbox" /><i></i></label>
+            <div>
+              <strong>AI speaker-aware reframing</strong>
+              <p>Uses Clips AI + Pyannote to follow the speaker. Needs a Hugging Face token with Pyannote access.</p>
+              <input id="hfToken" class="input" type="password" placeholder="hf_… (optional, saved locally)" />
+            </div>
+          </div>
+        </section>
+
+        <!-- STEP 2 -->
+        <section class="card">
+          <div class="step-head">
+            <span class="step-num">02</span>
+            <div>
+              <h2>Generate clips</h2>
+              <p>Download → find moments → render MP4s + thumbnails. Progress streams live below.</p>
+            </div>
+          </div>
+          <button id="generateBtn" class="btn btn-primary">Generate clips <span>→</span></button>
+
+          <div id="progressWrap" class="progress-wrap hidden">
+            <div class="progress-line"><span id="progressStage">Starting…</span><span id="progressPct">0%</span></div>
+            <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+          </div>
+          <div class="console-wrap">
+            <div class="console-title"><span class="dot"></span> PIPELINE LOG</div>
+            <div id="console" class="console"><div class="console-empty">Waiting for a job…</div></div>
+          </div>
+        </section>
+
+        <!-- STEP 3 -->
+        <section class="card hidden" id="clipsStep">
+          <div class="step-head">
+            <span class="step-num">03</span>
+            <div>
+              <h2>Review & select</h2>
+              <p>Pick the clips you want to publish.</p>
+            </div>
+          </div>
+          <div class="toolbar">
+            <button id="selectAll" class="btn btn-small">Select all</button>
+            <button id="selectNone" class="btn btn-small">Clear selection</button>
+            <button id="prepareOpenMotion" class="btn btn-small">Prepare for OpenMotion</button>
+            <span id="clipCount" class="muted"></span>
+          </div>
+          <div id="openmotionAssets" class="openmotion-assets hidden"></div>
+
+          <div class="thumb-studio">
+            <div class="thumb-head">
+              <h3>Thumbnail studio <span>· Google Stitch</span></h3>
+              <p>Generate a 9:16 cover for YouTube Shorts. TikTok covers come from a video frame.</p>
+            </div>
+            <div class="thumb-grid">
+              <label class="field">
+                <span>Clip</span>
+                <select id="thumbClip" class="input"></select>
+              </label>
+              <label class="field">
+                <span>Style preset</span>
+                <select id="thumbPreset" class="input">
+                  <option value="hook">Bold hook</option>
+                  <option value="curiosity">Curiosity gap</option>
+                  <option value="problem">Problem → solution</option>
+                  <option value="contrast">Before / after</option>
+                  <option value="custom">Custom (write below)</option>
+                </select>
+              </label>
+            </div>
+            <label class="field">
+              <span>Prompt</span>
+              <textarea id="thumbPrompt" class="input" rows="3"></textarea>
+            </label>
+            <div class="thumb-actions">
+              <button id="generateThumb" class="btn btn-primary">Generate 9:16 thumbnail <span>→</span></button>
+              <img id="thumbPreview" class="thumb-preview hidden" alt="Generated thumbnail preview" />
+              <span id="thumbStatus" class="muted"></span>
+            </div>
+            <details class="guide">
+              <summary>Thumbnail style prompt guide (TikTok / YouTube Shorts)</summary>
+              <div class="guide-body">
+                <p><b>Rules that work in the feed:</b> 9:16 canvas, 3–5 word headline, one focal subject, extreme contrast, readable at thumbnail size. Keep text inside the middle 60% — the bottom ~20% is covered by captions/buttons and the top by platform UI.</p>
+                <ul>
+                  <li><b>Bold hook:</b> one shocking number or claim, oversized type, subject looking into camera.</li>
+                  <li><b>Curiosity gap:</b> state the payoff but hide the answer — “The part nobody tells you…”</li>
+                  <li><b>Problem → solution:</b> split composition, frustrated face on one side, result on the other.</li>
+                  <li><b>Before / after:</b> hard diagonal split, desaturated left, vivid right, same subject.</li>
+                </ul>
+                <p><b>Avoid:</b> tiny body text, more than one idea, platform logos, trademarked characters, and putting key words near the bottom edge. Always add a short line describing the actual clip topic so the design matches the content.</p>
+                <p class="muted">The generated screen screenshot is normalized to 1080×1920 and attached to YouTube as a custom thumbnail. Postiz does not accept arbitrary cover images for TikTok — it uses a frame timestamp instead.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="panel-divider"></div>
+
+          <div class="thumb-studio" id="voiceStudioPanel">
+            <div class="thumb-head">
+              <h3>Voice studio <span>· VoiceStudio / Kokoro</span></h3>
+              <p>Generate narration from text with your local VoiceStudio backend or offline Kokoro TTS.</p>
+            </div>
+            <div class="thumb-grid">
+              <label class="field">
+                <span>Engine</span>
+                <select id="speechProvider" class="input">
+                  <option value="auto">Auto (VoiceStudio → Kokoro)</option>
+                  <option value="kokoro">Kokoro (local ONNX)</option>
+                  <option value="voicestudio">VoiceStudio API</option>
+                  <option value="voicestudio-cli">VoiceStudio CLI</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Voice</span>
+                <input id="speechVoice" class="input" placeholder="af_heart / alloy" />
+              </label>
+            </div>
+            <label class="field">
+              <span>Narration text</span>
+              <textarea id="speechText" class="input" rows="3" placeholder="Type the voice-over for this clip…"></textarea>
+            </label>
+            <div class="thumb-actions">
+              <button id="generateSpeech" class="btn btn-primary">Generate speech <span>→</span></button>
+              <audio id="speechPreview" class="hidden" controls></audio>
+              <span id="speechStatus" class="muted"></span>
+            </div>
+            <div id="audioStatus" class="status-box hidden"></div>
+          </div>
+
+          <div class="panel-divider"></div>
+
+          <div class="thumb-studio" id="motionStudio">
+            <div class="thumb-head">
+              <h3>Motion graphics <span>· HyperFrames + GSAP</span></h3>
+              <p>Recut a selected clip into an animated title card video.</p>
+            </div>
+            <div class="thumb-grid">
+              <label class="field">
+                <span>Clip</span>
+                <select id="motionClip" class="input"></select>
+              </label>
+              <label class="field">
+                <span>Style</span>
+                <select id="motionStyle" class="input">
+                  <option value="bold">Bold</option>
+                  <option value="neon">Neon</option>
+                  <option value="minimal">Minimal</option>
+                  <option value="sunset">Sunset</option>
+                </select>
+              </label>
+            </div>
+            <div class="thumb-grid">
+              <label class="field">
+                <span>Title</span>
+                <input id="motionTitle" class="input" placeholder="Big hook title" />
+              </label>
+              <label class="field">
+                <span>Subtitle</span>
+                <input id="motionSubtitle" class="input" placeholder="Optional kicker" />
+              </label>
+            </div>
+            <div class="thumb-actions">
+              <button id="renderMotion" class="btn btn-primary">Render motion video <span>→</span></button>
+              <span id="motionStatus" class="muted"></span>
+            </div>
+            <div id="motionPreview" class="openmotion-assets hidden"></div>
+          </div>
+
+          <div class="panel-divider"></div>
+
+          <div class="thumb-studio" id="assemblyStudio">
+            <div class="thumb-head">
+              <h3>Final assembly <span>· FilmCraft</span></h3>
+              <p>Use your selected clips — plus optional narration and music — as the source tracks for a full FilmCraft edit, then export the finished video.</p>
+            </div>
+            <div class="thumb-grid">
+              <label class="field">
+                <span>Title overlay <em>(optional)</em></span>
+                <input id="assemblyTitle" class="input" placeholder="Shown over the video" />
+              </label>
+              <label class="field">
+                <span>Narration</span>
+                <select id="assemblyNarration" class="input"><option value="">None</option></select>
+              </label>
+            </div>
+            <div class="thumb-grid">
+              <label class="field">
+                <span>Background music <em>(optional)</em></span>
+                <select id="assemblyMusic" class="input"><option value="">None</option></select>
+              </label>
+              <label class="field">
+                <span>Music volume (dB)</span>
+                <input id="assemblyMusicVol" class="input" type="number" value="-12" min="-60" max="12" />
+              </label>
+            </div>
+            <div class="thumb-actions">
+              <label class="checkline"><input type="checkbox" id="assemblyTransitions" /> Cross-dissolve between clips</label>
+              <button id="assembleBtn" class="btn btn-primary">Assemble final video in FilmCraft <span>→</span></button>
+              <span id="assemblyStatus" class="muted"></span>
+            </div>
+            <video id="assemblyPreview" class="hidden" controls style="max-width:100%;max-height:340px;margin-top:12px"></video>
+            <div id="assemblyResult" class="openmotion-assets hidden"></div>
+            <p class="hint">Opens the project headlessly, places clips on V1, narration on A1 and music on A2, then exports an MP4. The editable <code>.fcproj</code> is saved beside the output so you can open it in FilmCraft.</p>
+          </div>
+
+          <div id="clipGrid" class="clip-grid"></div>
+        </section>
+
+        <!-- STEP 4 -->
+        <section class="card hidden" id="publishStep">
+          <div class="step-head">
+            <span class="step-num">04</span>
+            <div>
+              <h2>Publish with Postiz</h2>
+              <p>Uploads each selected clip and creates a post per channel.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <span>Target channels</span>
+            <div id="channelList" class="channel-list"><span class="muted">Loading channels…</span></div>
+          </div>
+
+          <label class="field">
+            <span>Caption <em>(variables: {title}, {number}, {time})</em></span>
+            <textarea id="caption" class="input" rows="3" placeholder="A sharp moment from {title} — clip {number}"></textarea>
+          </label>
+
+          <div class="publish-row">
+            <select id="mode" class="input">
+              <option value="now">Publish now</option>
+              <option value="schedule">Schedule</option>
+              <option value="draft">Save as draft</option>
+            </select>
+            <input id="scheduledAt" class="input hidden" type="datetime-local" />
+            <button id="publishBtn" class="btn btn-primary">Publish selected <span>→</span></button>
+          </div>
+          <div id="publishResults" class="publish-results"></div>
+        </section>
+      </div>
+
+      <aside class="side-col">
+        <section class="panel">
+          <div class="panel-head"><h3>Connections</h3><span class="panel-icon">⚙</span></div>
+          <label class="field">
+            <span>Postiz API base URL</span>
+            <input id="postizUrl" class="input" value="https://api.postiz.com/public/v1" />
+          </label>
+          <label class="field">
+            <span>Postiz API key</span>
+            <input id="postizKey" class="input" type="password" placeholder="from Postiz → Settings" autocomplete="off" />
+          </label>
+          <button id="saveConfig" class="btn btn-block">Save & test connection</button>
+          <div id="connectionStatus" class="status-box">Not connected</div>
+          <p class="hint">Self-hosted? Use <code>https://your-host/api/public/v1</code>. Keys stay on this machine.</p>
+
+          <div class="panel-divider"></div>
+          <div class="panel-head"><h3>Stitch thumbnails</h3><span class="panel-icon">✦</span></div>
+          <label class="field">
+            <span>Stitch API key</span>
+            <input id="stitchKey" class="input" type="password" placeholder="from Stitch → Settings → API keys" autocomplete="off" />
+          </label>
+          <label class="field">
+            <span>Project ID <em>(optional)</em></span>
+            <input id="stitchProject" class="input" placeholder="uses your first project if blank" autocomplete="off" />
+          </label>
+          <button id="testStitch" class="btn btn-block">Save & test Stitch</button>
+          <div id="stitchStatus" class="status-box">Not connected</div>
+          <p class="hint">Create the key in Google Stitch → profile → Stitch settings → API keys.</p>
+
+          <div class="panel-divider"></div>
+          <div class="panel-head"><h3>VoiceStudio</h3><span class="panel-icon">◉</span></div>
+          <label class="field">
+            <span>Backend URL</span>
+            <input id="voiceStudioUrl" class="input" value="http://localhost:3900" />
+          </label>
+          <button id="testVoiceStudio" class="btn btn-block">Save & test VoiceStudio</button>
+          <div id="voiceStudioStatus" class="status-box">Not connected</div>
+          <p class="hint">Kokoro-82M runs locally via ONNX; VoiceStudio is used through its REST API or CLI when running.</p>
+
+          <div class="panel-divider"></div>
+          <div class="panel-head"><h3>FilmCraft editor</h3><span class="panel-icon">✂</span></div>
+          <label class="field">
+            <span>FilmCraft CLI path</span>
+            <input id="filmcraftPath" class="input" placeholder="C:\Program Files\ArtCraft\FilmCraft\filmcraft-cli.exe" />
+          </label>
+          <button id="testFilmcraft" class="btn btn-block">Save & test FilmCraft</button>
+          <div id="filmcraftStatus" class="status-box">Not connected</div>
+          <p class="hint">Auto-detected from the default ArtCraft install. FilmCraft assembles the final edit headlessly.</p>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><h3>Pipeline</h3><span class="panel-icon">↗</span></div>
+          <ol class="howto">
+            <li><b>yt-dlp</b> downloads the source video.</li>
+            <li><b>Clips AI</b> transcribes and finds topic changes — or the fast local engine splits on pauses.</li>
+            <li>Each moment is rendered to MP4 with a thumbnail.</li>
+            <li><b>Postiz</b> uploads the media and schedules posts to your channels.</li>
+          </ol>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><h3>Recent jobs</h3><span class="panel-icon">◷</span></div>
+          <div id="jobList" class="job-list"><span class="muted">No jobs yet.</span></div>
+        </section>
+      </aside>
+    </main>
+
+    <footer>Clipforge runs entirely on your machine · media in <code>yt-clip-studio/data/media</code></footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

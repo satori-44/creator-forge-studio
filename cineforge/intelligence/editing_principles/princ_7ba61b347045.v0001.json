@@ -1,0 +1,55 @@
+{
+  "entity_id": "princ_7ba61b347045",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "dc60abb81fd22dc84503f5551b793ca962158366d9490db3fc8d4e9d06e668e9",
+  "data": {
+    "principle_id": "princ_7ba61b347045",
+    "version": 1,
+    "title": "Anchor Primary Cuts to Musical Downbeats Without Breaking Legibility",
+    "technique": "Align >=65% of shot cuts within +/-120ms of musical beats while preserving visual legibility.",
+    "purpose": "Create subconscious audio-visual cohesion that increases perceived craft polish and replay value.",
+    "when_appropriate": "Rhythm-forward genres (phonk, hardtekk, hip-hop, trailer percussion, velocity edits).",
+    "when_to_avoid": "Avoid forcing micro-cuts on every transient when emotional dialogue or slow atmospheric storytelling requires breathing room.",
+    "musical_conditions": "Clear transient grid or percussive beat structure (>=90 BPM or strong orchestral hits).",
+    "storytelling_conditions": "Emotional or physical momentum aligns with musical cadence.",
+    "visual_conditions": "Land visual motion peaks or hard cuts within +/-120ms of musical beats.",
+    "supporting_audience_responses": [
+      "creative_appreciation:beat_synchronization (n=3)",
+      "audience_behavior_signals:replay_intention (n=3)",
+      "narrative_response:emotional_payoff (n=3)",
+      "emotional_response:admiration (n=2)",
+      "emotional_response:satisfaction (n=2)"
+    ],
+    "observed_exceptions": [
+      "Audience negative feedback observed alongside pattern: poor_pacing (n=2)."
+    ],
+    "test_protocol": "Measure beat-sync alignment delta and blind viewer preference against unaligned cuts across unseen tracks.",
+    "source_pattern_ids": [
+      "pat_397e23f539fa"
+    ],
+    "supporting_video_ids": [
+      "vid_emg_003",
+      "vid_exc_001",
+      "vid_exc_002",
+      "vid_exp_008",
+      "vid_ord_004"
+    ],
+    "independent_creator_count": 3,
+    "scope": "universal",
+    "validation_stage": "VERSIONED_KNOWLEDGE",
+    "benchmark_summary": {
+      "benchmark_run_id": "bench_ea96488a880d",
+      "passed": true,
+      "storytelling_delta": 0.14,
+      "music_sync_delta": 0.32,
+      "shot_selection_delta": 0.15,
+      "human_preference_win_rate": 0.92,
+      "cross_genre_pass_rate": 1.0,
+      "regressions_detected": []
+    },
+    "created_at": "2026-12-15T05:04:34Z",
+    "updated_at": "2026-12-15T05:04:34Z"
+  }
+}

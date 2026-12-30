@@ -1,0 +1,361 @@
+{
+  "dataset_name": "cineforge_comparative_demo_v1",
+  "creators": [
+    {
+      "creator_id": "cr_kairo_cuts",
+      "platform": "tiktok",
+      "username": "kairo.cuts",
+      "display_name": "Kairo Cuts",
+      "profile_url": "https://www.tiktok.com/@kairo.cuts",
+      "bio": "Dark cinematic & character movie edits",
+      "follower_count": 148000,
+      "recurring_style_tags": ["pre-drop-hold", "dark-grading", "character-motif"],
+      "source_provider": "manual_reference_submission"
+    },
+    {
+      "creator_id": "cr_vesper_frames",
+      "platform": "tiktok",
+      "username": "vesper.frames",
+      "display_name": "Vesper Frames",
+      "profile_url": "https://www.tiktok.com/@vesper.frames",
+      "bio": "Emotional storytelling & trailer pacing",
+      "follower_count": 62000,
+      "recurring_style_tags": ["pacing-contrast", "emotional-payoff", "match-cut"],
+      "source_provider": "manual_reference_submission"
+    },
+    {
+      "creator_id": "cr_nova_velocity",
+      "platform": "tiktok",
+      "username": "nova.velocity",
+      "display_name": "Nova Velocity",
+      "profile_url": "https://www.tiktok.com/@nova.velocity",
+      "bio": "New editor exploring phonk & villain storytelling",
+      "follower_count": 11500,
+      "recurring_style_tags": ["beat-sync", "pre-drop-hold", "selective-ramp"],
+      "source_provider": "manual_reference_submission"
+    },
+    {
+      "creator_id": "cr_flash_spam",
+      "platform": "tiktok",
+      "username": "flash.spam.edits",
+      "display_name": "Flash Spam",
+      "profile_url": "https://www.tiktok.com/@flash.spam.edits",
+      "bio": "Daily edits #fyp",
+      "follower_count": 210000,
+      "recurring_style_tags": ["heavy-shake", "flash-overlays"],
+      "source_provider": "manual_reference_submission"
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "vid_exc_001",
+      "creator_id": "cr_kairo_cuts",
+      "platform": "tiktok",
+      "source_url": "https://www.tiktok.com/@kairo.cuts/video/7400000001",
+      "title": "Dune Paul Atreides — Dark Cinematic Edit",
+      "description": "Suspense buildup before the vision drop, mirrored gaze ending.",
+      "niche": "dark cinematic edits",
+      "cohort": "exceptional",
+      "duration_seconds": 14.0,
+      "music_title": "Shadow Pulse",
+      "music_genre": "dark_synthwave",
+      "sound_id": "snd_shadow_pulse",
+      "source_movie": "Dune: Part Two",
+      "hashtags": ["cinematicedit", "movieedit", "darkcinematic"],
+      "published_at": "2026-11-10T18:00:00Z",
+      "metrics": { "views": 920000, "likes": 175000, "shares": 34000, "comments": 8200, "saves": 41000 },
+      "creative_rubric": { "creative_editing_quality": 92, "storytelling_quality": 90, "musical_synchronization": 94 },
+      "audio_annotations": {
+        "bpm": 120.0,
+        "beat_timestamps": [0.0, 0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 5.0, 6.0, 6.5, 7.0, 7.5, 8.0, 9.0, 10.0, 11.5, 14.0],
+        "drop_timestamps": [6.0]
+      },
+      "shot_annotations": [
+        { "start_sec": 0.0, "end_sec": 1.5, "transition_in": "opening", "speed_profile": "normal" },
+        { "start_sec": 1.5, "end_sec": 3.5, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 3.5, "end_sec": 6.0, "transition_in": "hard_cut", "speed_profile": "slow_hold" },
+        { "start_sec": 6.0, "end_sec": 6.5, "transition_in": "match_cut", "speed_profile": "ramp_fast" },
+        { "start_sec": 6.5, "end_sec": 7.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 7.0, "end_sec": 7.5, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 7.5, "end_sec": 9.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 9.0, "end_sec": 11.5, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 11.5, "end_sec": 14.0, "transition_in": "hard_cut", "speed_profile": "slow_hold" }
+      ],
+      "editorial_notes": {
+        "character_continuity_motif": true,
+        "emotional_ending_payoff": true,
+        "color_treatment": "desaturated_amber_teal",
+        "typography": "minimal_serif"
+      }
+    },
+    {
+      "video_id": "vid_exc_002",
+      "creator_id": "cr_vesper_frames",
+      "platform": "tiktok",
+      "source_url": "https://www.tiktok.com/@vesper.frames/video/7400000002",
+      "title": "Blade Runner 2049 — Emotional Storytelling Edit",
+      "description": "Snowfall anticipation hold into beat drop, calm emotional resolution.",
+      "niche": "emotional movie edits",
+      "cohort": "exceptional",
+      "duration_seconds": 15.0,
+      "music_title": "Shadow Pulse",
+      "music_genre": "atmospheric_synth",
+      "sound_id": "snd_shadow_pulse",
+      "source_movie": "Blade Runner 2049",
+      "hashtags": ["emotionaledit", "storytellingedit", "bladerunner"],
+      "published_at": "2026-11-12T20:00:00Z",
+      "metrics": { "views": 540000, "likes": 112000, "shares": 23500, "comments": 5900, "saves": 29000 },
+      "creative_rubric": { "creative_editing_quality": 90, "storytelling_quality": 95, "musical_synchronization": 89 },
+      "audio_annotations": {
+        "bpm": 120.0,
+        "beat_timestamps": [0.0, 1.0, 2.0, 4.0, 6.0, 6.5, 7.0, 7.5, 8.5, 10.0, 12.0, 15.0],
+        "drop_timestamps": [6.0]
+      },
+      "shot_annotations": [
+        { "start_sec": 0.0, "end_sec": 2.0, "transition_in": "opening", "speed_profile": "normal" },
+        { "start_sec": 2.0, "end_sec": 4.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 4.0, "end_sec": 6.0, "transition_in": "hard_cut", "speed_profile": "slow_hold" },
+        { "start_sec": 6.0, "end_sec": 6.5, "transition_in": "match_cut", "speed_profile": "ramp_fast" },
+        { "start_sec": 6.5, "end_sec": 7.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 7.0, "end_sec": 7.5, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 7.5, "end_sec": 10.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 10.0, "end_sec": 12.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 12.0, "end_sec": 15.0, "transition_in": "hard_cut", "speed_profile": "slow_hold" }
+      ],
+      "editorial_notes": {
+        "character_continuity_motif": true,
+        "emotional_ending_payoff": true,
+        "color_treatment": "cyan_neon_warm_skin",
+        "typography": "none"
+      }
+    },
+    {
+      "video_id": "vid_emg_003",
+      "creator_id": "cr_nova_velocity",
+      "platform": "tiktok",
+      "source_url": "https://www.tiktok.com/@nova.velocity/video/7400000003",
+      "title": "The Batman — Villain & Hero Contrast Phonk Edit",
+      "description": "Emerging creator with tight beat sync and pre-drop hold.",
+      "niche": "villain edits",
+      "cohort": "emerging_creator",
+      "duration_seconds": 12.0,
+      "music_title": "Midnight Phonk",
+      "music_genre": "phonk",
+      "sound_id": "snd_midnight_phonk",
+      "source_movie": "The Batman",
+      "hashtags": ["villainedit", "phonkedit", "beatsync"],
+      "published_at": "2026-11-15T14:00:00Z",
+      "metrics": { "views": 210000, "likes": 46000, "shares": 9800, "comments": 2600, "saves": 14000 },
+      "creative_rubric": { "creative_editing_quality": 88, "storytelling_quality": 84, "musical_synchronization": 93 },
+      "audio_annotations": {
+        "bpm": 120.0,
+        "beat_timestamps": [0.0, 1.5, 3.0, 5.0, 5.5, 6.0, 6.5, 7.5, 9.5, 12.0],
+        "drop_timestamps": [5.0]
+      },
+      "shot_annotations": [
+        { "start_sec": 0.0, "end_sec": 1.5, "transition_in": "opening", "speed_profile": "normal" },
+        { "start_sec": 1.5, "end_sec": 3.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 3.0, "end_sec": 5.0, "transition_in": "hard_cut", "speed_profile": "slow_hold" },
+        { "start_sec": 5.0, "end_sec": 5.5, "transition_in": "hard_cut", "speed_profile": "ramp_fast" },
+        { "start_sec": 5.5, "end_sec": 6.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 6.0, "end_sec": 6.5, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 6.5, "end_sec": 9.5, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 9.5, "end_sec": 12.0, "transition_in": "hard_cut", "speed_profile": "slow_hold" }
+      ],
+      "editorial_notes": {
+        "character_continuity_motif": true,
+        "emotional_ending_payoff": true,
+        "color_treatment": "crimson_noir",
+        "typography": "bold_condensed"
+      }
+    },
+    {
+      "video_id": "vid_ord_004",
+      "creator_id": "cr_kairo_cuts",
+      "platform": "tiktok",
+      "source_url": "https://www.tiktok.com/@kairo.cuts/video/7400000004",
+      "title": "Inception Hallway — Standard Cut Edit",
+      "description": "Competent pacing, ordinary performance without anticipation hold.",
+      "niche": "cinematic movie edits",
+      "cohort": "ordinary",
+      "duration_seconds": 12.0,
+      "music_title": "Pulse Drive",
+      "music_genre": "hip-hop",
+      "sound_id": "snd_pulse_drive",
+      "source_movie": "Inception",
+      "hashtags": ["movieedit", "inception"],
+      "published_at": "2026-11-16T12:00:00Z",
+      "metrics": { "views": 95000, "likes": 8500, "shares": 850, "comments": 220, "saves": 1200 },
+      "creative_rubric": { "creative_editing_quality": 66, "storytelling_quality": 62, "musical_synchronization": 68 },
+      "audio_annotations": {
+        "bpm": 120.0,
+        "beat_timestamps": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0],
+        "drop_timestamps": []
+      },
+      "shot_annotations": [
+        { "start_sec": 0.0, "end_sec": 2.0, "transition_in": "opening" },
+        { "start_sec": 2.0, "end_sec": 4.0, "transition_in": "hard_cut" },
+        { "start_sec": 4.0, "end_sec": 6.0, "transition_in": "hard_cut" },
+        { "start_sec": 6.0, "end_sec": 8.0, "transition_in": "hard_cut" },
+        { "start_sec": 8.0, "end_sec": 10.0, "transition_in": "hard_cut" },
+        { "start_sec": 10.0, "end_sec": 12.0, "transition_in": "hard_cut" }
+      ],
+      "editorial_notes": {
+        "character_continuity_motif": false,
+        "emotional_ending_payoff": false,
+        "color_treatment": "neutral_film"
+      }
+    },
+    {
+      "video_id": "vid_ord_005",
+      "creator_id": "cr_vesper_frames",
+      "platform": "tiktok",
+      "source_url": "https://www.tiktok.com/@vesper.frames/video/7400000005",
+      "title": "Oppenheimer — Quick Dialogue Cut",
+      "description": "Average reach comparison video with steady mid-tempo cuts.",
+      "niche": "storytelling edits",
+      "cohort": "ordinary",
+      "duration_seconds": 12.0,
+      "music_title": "Clockwork Pulse",
+      "music_genre": "cinematic_orchestral",
+      "sound_id": "snd_clockwork",
+      "source_movie": "Oppenheimer",
+      "hashtags": ["storytellingedit", "oppenheimer"],
+      "published_at": "2026-11-17T10:00:00Z",
+      "metrics": { "views": 78000, "likes": 7100, "shares": 620, "comments": 190, "saves": 900 },
+      "creative_rubric": { "creative_editing_quality": 68, "storytelling_quality": 70, "musical_synchronization": 65 },
+      "audio_annotations": {
+        "bpm": 100.0,
+        "beat_timestamps": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0],
+        "drop_timestamps": []
+      },
+      "shot_annotations": [
+        { "start_sec": 0.0, "end_sec": 2.0, "transition_in": "opening" },
+        { "start_sec": 2.0, "end_sec": 4.2, "transition_in": "hard_cut" },
+        { "start_sec": 4.2, "end_sec": 6.5, "transition_in": "hard_cut" },
+        { "start_sec": 6.5, "end_sec": 8.9, "transition_in": "hard_cut" },
+        { "start_sec": 8.9, "end_sec": 10.8, "transition_in": "hard_cut" },
+        { "start_sec": 10.8, "end_sec": 12.0, "transition_in": "hard_cut" }
+      ],
+      "editorial_notes": {
+        "character_continuity_motif": false,
+        "emotional_ending_payoff": false
+      }
+    },
+    {
+      "video_id": "vid_wk_006",
+      "creator_id": "cr_flash_spam",
+      "platform": "tiktok",
+      "source_url": "https://www.tiktok.com/@flash.spam.edits/video/7400000006",
+      "title": "Action Montage #94 — Heavy Flash Transitions",
+      "description": "High-follower creator but weak engagement due to off-beat cuts and excessive flash/shake.",
+      "niche": "velocity edits",
+      "cohort": "weak",
+      "duration_seconds": 10.0,
+      "music_title": "Midnight Phonk",
+      "music_genre": "phonk",
+      "sound_id": "snd_midnight_phonk",
+      "source_movie": "Fast X",
+      "hashtags": ["velocityedit", "fyp"],
+      "published_at": "2026-11-18T16:00:00Z",
+      "metrics": { "views": 64000, "likes": 2100, "shares": 90, "comments": 75, "saves": 120 },
+      "creative_rubric": { "creative_editing_quality": 34, "storytelling_quality": 28, "musical_synchronization": 31 },
+      "audio_annotations": {
+        "bpm": 128.0,
+        "beat_timestamps": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0],
+        "drop_timestamps": [5.0]
+      },
+      "shot_annotations": [
+        { "start_sec": 0.0, "end_sec": 1.4, "transition_in": "opening" },
+        { "start_sec": 1.4, "end_sec": 2.7, "transition_in": "zoom_flash" },
+        { "start_sec": 2.7, "end_sec": 4.3, "transition_in": "shake_flash" },
+        { "start_sec": 4.3, "end_sec": 5.6, "transition_in": "zoom_flash" },
+        { "start_sec": 5.6, "end_sec": 7.3, "transition_in": "glitch_flash" },
+        { "start_sec": 7.3, "end_sec": 8.8, "transition_in": "shake_flash" },
+        { "start_sec": 8.8, "end_sec": 10.0, "transition_in": "zoom_flash" }
+      ],
+      "editorial_notes": {
+        "heavy_effect_overlay": true,
+        "character_continuity_motif": false,
+        "emotional_ending_payoff": false
+      }
+    },
+    {
+      "video_id": "vid_wk_007",
+      "creator_id": "cr_flash_spam",
+      "platform": "tiktok",
+      "source_url": "https://www.tiktok.com/@flash.spam.edits/video/7400000007",
+      "title": "Random Villain Clips — Hardtekk Flash",
+      "description": "Disconnected clips, off-beat transitions, abrupt cutoff.",
+      "niche": "hardtekk edits",
+      "cohort": "weak",
+      "duration_seconds": 9.5,
+      "music_title": "Tekk Overdrive",
+      "music_genre": "hardtekk",
+      "sound_id": "snd_tekk_overdrive",
+      "source_movie": "Mixed",
+      "hashtags": ["hardtekk", "villainedit"],
+      "published_at": "2026-11-19T16:00:00Z",
+      "metrics": { "views": 41000, "likes": 1200, "shares": 45, "comments": 40, "saves": 60 },
+      "creative_rubric": { "creative_editing_quality": 30, "storytelling_quality": 25, "musical_synchronization": 29 },
+      "audio_annotations": {
+        "bpm": 150.0,
+        "beat_timestamps": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0],
+        "drop_timestamps": [4.0]
+      },
+      "shot_annotations": [
+        { "start_sec": 0.0, "end_sec": 1.3, "transition_in": "opening" },
+        { "start_sec": 1.3, "end_sec": 2.6, "transition_in": "shake_flash" },
+        { "start_sec": 2.6, "end_sec": 3.8, "transition_in": "glitch_flash" },
+        { "start_sec": 3.8, "end_sec": 5.4, "transition_in": "zoom_flash" },
+        { "start_sec": 5.4, "end_sec": 7.1, "transition_in": "shake_flash" },
+        { "start_sec": 7.1, "end_sec": 8.4, "transition_in": "glitch_flash" },
+        { "start_sec": 8.4, "end_sec": 9.5, "transition_in": "zoom_flash" }
+      ],
+      "editorial_notes": {
+        "heavy_effect_overlay": true,
+        "character_continuity_motif": false,
+        "emotional_ending_payoff": false
+      }
+    },
+    {
+      "video_id": "vid_exp_008",
+      "creator_id": "cr_vesper_frames",
+      "platform": "tiktok",
+      "source_url": "https://www.tiktok.com/@vesper.frames/video/7400000008",
+      "title": "Spider-Verse — Experimental Aspect Ratio & Match Cut",
+      "description": "Experimental frame-rate shifts and selective speed ramps.",
+      "niche": "experimental editing",
+      "cohort": "experimental",
+      "duration_seconds": 13.0,
+      "music_title": "Prism Drift",
+      "music_genre": "experimental_electronic",
+      "sound_id": "snd_prism_drift",
+      "source_movie": "Spider-Man: Across the Spider-Verse",
+      "hashtags": ["experimentaledit", "animeedit", "transitionedit"],
+      "published_at": "2026-11-20T19:00:00Z",
+      "metrics": { "views": 185000, "likes": 36000, "shares": 7900, "comments": 1950, "saves": 11200 },
+      "creative_rubric": { "creative_editing_quality": 89, "storytelling_quality": 82, "musical_synchronization": 87 },
+      "audio_annotations": {
+        "bpm": 120.0,
+        "beat_timestamps": [0.0, 1.5, 3.0, 5.0, 5.5, 6.0, 6.5, 8.5, 10.5, 13.0],
+        "drop_timestamps": [5.0]
+      },
+      "shot_annotations": [
+        { "start_sec": 0.0, "end_sec": 1.5, "transition_in": "opening", "speed_profile": "normal" },
+        { "start_sec": 1.5, "end_sec": 3.0, "transition_in": "match_cut", "speed_profile": "normal" },
+        { "start_sec": 3.0, "end_sec": 5.0, "transition_in": "hard_cut", "speed_profile": "slow_hold" },
+        { "start_sec": 5.0, "end_sec": 5.5, "transition_in": "match_cut", "speed_profile": "ramp_fast" },
+        { "start_sec": 5.5, "end_sec": 6.0, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 6.0, "end_sec": 6.5, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 6.5, "end_sec": 10.5, "transition_in": "hard_cut", "speed_profile": "normal" },
+        { "start_sec": 10.5, "end_sec": 13.0, "transition_in": "hard_cut", "speed_profile": "slow_hold" }
+      ],
+      "editorial_notes": {
+        "character_continuity_motif": true,
+        "emotional_ending_payoff": true,
+        "speed_ramps": true
+      }
+    }
+  ]
+}

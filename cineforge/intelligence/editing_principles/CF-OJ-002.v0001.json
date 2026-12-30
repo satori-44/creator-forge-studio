@@ -1,0 +1,39 @@
+{
+  "entity_id": "CF-OJ-002",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "5acce1fee87543037fcd21c67b84120b1508510222c6836000ae0154c9485a1e",
+  "data": {
+    "principle_id": "CF-OJ-002",
+    "version": 1,
+    "title": "Provocative Evaluative Framing Ignites Comment Conversation",
+    "technique": "Frame character edits around a sharp evaluative thesis or comparison question when community debate is desired.",
+    "purpose": "Multiply active viewer commentary and re-engagement around character craft.",
+    "when_appropriate": "Villain, hero, strongest-scene, and character-ranking edits.",
+    "when_to_avoid": "Intimate grief, nostalgia, or tender emotional edits where debate bait cheapens the mood.",
+    "musical_conditions": "Dramatic, dark cinematic, phonk, or epic scores.",
+    "storytelling_conditions": "Polarizing or iconic characters with strong audience opinions.",
+    "visual_conditions": "Highlight peak defining moments that defend the thesis visually.",
+    "supporting_audience_responses": [
+      "Controlled 4.5M-view live comparison: @captainevenn earned 5,729 comments vs 578 comments on passive caption (9.9x)"
+    ],
+    "observed_exceptions": [
+      "Hollow clickbait captions unsupported by edit quality trigger backlash."
+    ],
+    "test_protocol": "Compare evaluative thesis captions vs neutral captions across matched character edits.",
+    "source_pattern_ids": [
+      "pat_foundational_debate_framing"
+    ],
+    "supporting_video_ids": [
+      "ttref_3798a771912f",
+      "ttref_cc2712184e93"
+    ],
+    "independent_creator_count": 2,
+    "scope": "genre_specific",
+    "validation_stage": "PROPOSED",
+    "benchmark_summary": null,
+    "created_at": "2026-12-15T06:49:37Z",
+    "updated_at": "2026-12-15T06:49:37Z"
+  }
+}

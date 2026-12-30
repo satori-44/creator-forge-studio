@@ -1,0 +1,138 @@
+{
+  "entity_id": "vid_exc_001",
+  "category": "audience_insights",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "225aacda4f518feaadc8f475f15608820e439f05a8e2a2a6379757021a500c4c",
+  "data": {
+    "analysis_id": "aud_13ea5d698402",
+    "video_id": "vid_exc_001",
+    "analyzed_at": "2026-12-15T05:04:34Z",
+    "source_provider": "user_comment_export",
+    "sample_size": 5,
+    "meaningful_comment_count": 4,
+    "filtered_low_signal_count": 1,
+    "sarcasm_flagged_count": 0,
+    "pii_scrubbed": true,
+    "dimensions": {
+      "emotional_response": {
+        "excitement": 1,
+        "admiration": 1
+      },
+      "creative_appreciation": {
+        "beat_synchronization": 2,
+        "transition_quality": 1,
+        "editing_quality": 1,
+        "music_selection": 1
+      },
+      "narrative_response": {
+        "anticipation": 1,
+        "emotional_payoff": 1,
+        "desire_for_continuation": 1
+      },
+      "audience_behavior_signals": {
+        "replay_intention": 1,
+        "source_movie_request": 1
+      },
+      "negative_feedback": {}
+    },
+    "technique_specific_praise_ratio": 0.6667,
+    "repeated_observations": [
+      {
+        "label": "beat_synchronization",
+        "count": 2,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c01",
+          "c03"
+        ]
+      },
+      {
+        "label": "excitement",
+        "count": 1,
+        "dimension": "emotional_response",
+        "example_comment_ids": [
+          "c01"
+        ]
+      },
+      {
+        "label": "admiration",
+        "count": 1,
+        "dimension": "emotional_response",
+        "example_comment_ids": [
+          "c03"
+        ]
+      },
+      {
+        "label": "transition_quality",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c01"
+        ]
+      },
+      {
+        "label": "editing_quality",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c03"
+        ]
+      },
+      {
+        "label": "music_selection",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c03"
+        ]
+      },
+      {
+        "label": "anticipation",
+        "count": 1,
+        "dimension": "narrative_response",
+        "example_comment_ids": [
+          "c01"
+        ]
+      },
+      {
+        "label": "emotional_payoff",
+        "count": 1,
+        "dimension": "narrative_response",
+        "example_comment_ids": [
+          "c02"
+        ]
+      },
+      {
+        "label": "desire_for_continuation",
+        "count": 1,
+        "dimension": "narrative_response",
+        "example_comment_ids": [
+          "c04"
+        ]
+      },
+      {
+        "label": "replay_intention",
+        "count": 1,
+        "dimension": "audience_behavior_signals",
+        "example_comment_ids": [
+          "c02"
+        ]
+      },
+      {
+        "label": "source_movie_request",
+        "count": 1,
+        "dimension": "audience_behavior_signals",
+        "example_comment_ids": [
+          "c04"
+        ]
+      }
+    ],
+    "contradictory_responses": [],
+    "caveats": [
+      "Comments represent self-selected vocal viewers, not universal audience sentiment.",
+      "Fandom attachment, meme repetition, and comment-ranking bias may inflate positive counts.",
+      "Small sample size (n=5): treat audience signals as directional evidence only."
+    ]
+  }
+}

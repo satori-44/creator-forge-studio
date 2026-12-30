@@ -1,0 +1,79 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+*.local
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Agent workspace & local runtime state
+.workbuddy-ai/
+.hyperframes/
+.hf-cache/
+.agents/skills/real-sfx/config.json
+
+# Local app configuration, user media & render outputs
+clip-studio/data/config.json
+clip-studio/data/media/*
+!clip-studio/data/media/.gitkeep
+clip-studio/data/studio_pipeline/
+clip-studio/exports/
+*.forge.json
+
+# Kokoro model binaries (downloaded automatically on first start or via download scripts)
+clip-studio/models/kokoro/onnx/*.onnx
+clip-studio/models/kokoro/voices-v1.0.bin
+clip-studio/models/kokoro/voices/*.bin
+clip-studio/models/kokoro/**/.part_*
+clip-studio/models/kokoro/**/.vp_*
+clip-studio/models/kokoro/**/*.tmp
+
+# Downloaded third-party reference media (kept local only)
+cineforge/intelligence/**/downloads/
+cineforge/intelligence/**/thumbnails/
+cineforge/intelligence/**/videos/
+cineforge/**/runs/
+
+# Optional local sound libraries & sample presets assets
+free-assets/music-library/
+free-assets/sfx-library/
+
+# Media files never committed at repository root or personal project folders
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# Local scratch / external checkouts
+tools/
+/f1 channel/
+/aquarian-*/
+/ferrari-*/
+/guardian-*/
+/kallaway-*/
+/librecorsa/
+/mercedes-*/
+/tribe-*/
+/yt-clip-studio/

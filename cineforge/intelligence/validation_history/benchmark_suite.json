@@ -1,0 +1,38 @@
+{
+  "suite_id": "cineforge_unseen_benchmark_v1",
+  "description": "Permanent held-out benchmark of unseen movie-and-music pairs for testing proposed editing principles before production promotion.",
+  "cases": [
+    {
+      "case_id": "bench_dune_dark_synth",
+      "movie_profile": "sci_fi_epic_character_reveal",
+      "music_genre": "dark_synthwave",
+      "has_musical_drop": true,
+      "has_emotional_arc": true,
+      "tempo_bpm": 118
+    },
+    {
+      "case_id": "bench_whiplash_phonk",
+      "movie_profile": "high_tension_performance_duel",
+      "music_genre": "phonk",
+      "has_musical_drop": true,
+      "has_emotional_arc": true,
+      "tempo_bpm": 134
+    },
+    {
+      "case_id": "bench_interstellar_orchestral",
+      "movie_profile": "emotional_farewell_drama",
+      "music_genre": "cinematic_orchestral",
+      "has_musical_drop": false,
+      "has_emotional_arc": true,
+      "tempo_bpm": 76
+    },
+    {
+      "case_id": "bench_johnwick_hardtekk",
+      "movie_profile": "kinetic_action_sequence",
+      "music_genre": "hardtekk",
+      "has_musical_drop": true,
+      "has_emotional_arc": false,
+      "tempo_bpm": 152
+    }
+  ]
+}

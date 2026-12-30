@@ -1,0 +1,24 @@
+{
+  "entity_id": "archetype_widescreen_cinema_architect",
+  "category": "style_profiles",
+  "version": 1,
+  "recorded_at": "2026-12-15T09:01:00Z",
+  "content_sha256": "da7056085f6dbfebe0418017b7eb0ead60a1d1d230a882fcaadb36c51baf17ee",
+  "data": {
+    "profile_id": "archetype_widescreen_cinema_architect",
+    "name": "Widescreen Cinema Architect (42.6 cpm, 58.4s, 24fps, 1920x1080)",
+    "verified_creators": [
+      "@areqaep"
+    ],
+    "measured_medians": {
+      "cuts_per_min": 42.6,
+      "duration_sec": 58.4,
+      "opening_sec": 6.99,
+      "ending_sec": 4.54,
+      "pacing_stddev_sec": 2.23,
+      "fps": 24,
+      "resolution": "1920x1080"
+    },
+    "observed_at": "2026-12-15T09:01:00Z"
+  }
+}

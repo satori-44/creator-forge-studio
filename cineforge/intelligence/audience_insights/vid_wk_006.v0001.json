@@ -1,0 +1,91 @@
+{
+  "entity_id": "vid_wk_006",
+  "category": "audience_insights",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:35Z",
+  "content_sha256": "2ffdb511f5f91fd66bdd978039d5d3b2d46f47e6eaeae14bd71023b929ab285a",
+  "data": {
+    "analysis_id": "aud_e6200d2ce8a4",
+    "video_id": "vid_wk_006",
+    "analyzed_at": "2026-12-15T05:04:34Z",
+    "source_provider": "user_comment_export",
+    "sample_size": 3,
+    "meaningful_comment_count": 3,
+    "filtered_low_signal_count": 0,
+    "sarcasm_flagged_count": 1,
+    "pii_scrubbed": true,
+    "dimensions": {
+      "emotional_response": {},
+      "creative_appreciation": {},
+      "narrative_response": {
+        "confusion": 1
+      },
+      "audience_behavior_signals": {},
+      "negative_feedback": {
+        "excessive_effects": 1,
+        "bad_scene_selection": 1,
+        "confusing_narrative": 1,
+        "poor_synchronization": 1,
+        "sarcastic_critique": 1
+      }
+    },
+    "technique_specific_praise_ratio": 0.0,
+    "repeated_observations": [
+      {
+        "label": "confusion",
+        "count": 1,
+        "dimension": "narrative_response",
+        "example_comment_ids": [
+          "c16"
+        ]
+      },
+      {
+        "label": "excessive_effects",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c15"
+        ]
+      },
+      {
+        "label": "bad_scene_selection",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c16"
+        ]
+      },
+      {
+        "label": "confusing_narrative",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c16"
+        ]
+      },
+      {
+        "label": "poor_synchronization",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c16"
+        ]
+      },
+      {
+        "label": "sarcastic_critique",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c17"
+        ]
+      }
+    ],
+    "contradictory_responses": [],
+    "caveats": [
+      "Comments represent self-selected vocal viewers, not universal audience sentiment.",
+      "Fandom attachment, meme repetition, and comment-ranking bias may inflate positive counts.",
+      "Small sample size (n=3): treat audience signals as directional evidence only.",
+      "Detected 1 likely sarcastic comment(s) excluded from positive signals."
+    ]
+  }
+}

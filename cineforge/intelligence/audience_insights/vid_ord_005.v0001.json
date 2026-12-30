@@ -1,0 +1,33 @@
+{
+  "entity_id": "vid_ord_005",
+  "category": "audience_insights",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:35Z",
+  "content_sha256": "a29768efe9075aa1f52e93d9328997ab4ee7f22a6ae188fb0eaab11ce563b3df",
+  "data": {
+    "analysis_id": "aud_0a9f94a4eb79",
+    "video_id": "vid_ord_005",
+    "analyzed_at": "2026-12-15T05:04:34Z",
+    "source_provider": "user_comment_export",
+    "sample_size": 0,
+    "meaningful_comment_count": 0,
+    "filtered_low_signal_count": 0,
+    "sarcasm_flagged_count": 0,
+    "pii_scrubbed": true,
+    "dimensions": {
+      "emotional_response": {},
+      "creative_appreciation": {},
+      "narrative_response": {},
+      "audience_behavior_signals": {},
+      "negative_feedback": {}
+    },
+    "technique_specific_praise_ratio": 0.0,
+    "repeated_observations": [],
+    "contradictory_responses": [],
+    "caveats": [
+      "Comments represent self-selected vocal viewers, not universal audience sentiment.",
+      "Fandom attachment, meme repetition, and comment-ranking bias may inflate positive counts.",
+      "Small sample size (n=0): treat audience signals as directional evidence only."
+    ]
+  }
+}

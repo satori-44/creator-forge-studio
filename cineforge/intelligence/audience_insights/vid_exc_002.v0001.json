@@ -1,0 +1,123 @@
+{
+  "entity_id": "vid_exc_002",
+  "category": "audience_insights",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "3e8a3cb66040dec0d246b76f3b11d945bb150b3f302e52e99ad1f8976ddf23b6",
+  "data": {
+    "analysis_id": "aud_eb9f648dd2cc",
+    "video_id": "vid_exc_002",
+    "analyzed_at": "2026-12-15T05:04:34Z",
+    "source_provider": "user_comment_export",
+    "sample_size": 4,
+    "meaningful_comment_count": 4,
+    "filtered_low_signal_count": 0,
+    "sarcasm_flagged_count": 0,
+    "pii_scrubbed": true,
+    "dimensions": {
+      "emotional_response": {
+        "sadness": 1,
+        "satisfaction": 1
+      },
+      "creative_appreciation": {
+        "scene_selection": 1,
+        "music_selection": 1,
+        "storytelling": 1
+      },
+      "narrative_response": {
+        "emotional_payoff": 1
+      },
+      "audience_behavior_signals": {
+        "saving_intention": 1,
+        "song_request": 1
+      },
+      "negative_feedback": {
+        "poor_pacing": 1
+      }
+    },
+    "technique_specific_praise_ratio": 1.0,
+    "repeated_observations": [
+      {
+        "label": "sadness",
+        "count": 1,
+        "dimension": "emotional_response",
+        "example_comment_ids": [
+          "c06"
+        ]
+      },
+      {
+        "label": "satisfaction",
+        "count": 1,
+        "dimension": "emotional_response",
+        "example_comment_ids": [
+          "c06"
+        ]
+      },
+      {
+        "label": "scene_selection",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c06"
+        ]
+      },
+      {
+        "label": "music_selection",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c07"
+        ]
+      },
+      {
+        "label": "storytelling",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c07"
+        ]
+      },
+      {
+        "label": "emotional_payoff",
+        "count": 1,
+        "dimension": "narrative_response",
+        "example_comment_ids": [
+          "c06"
+        ]
+      },
+      {
+        "label": "saving_intention",
+        "count": 1,
+        "dimension": "audience_behavior_signals",
+        "example_comment_ids": [
+          "c08"
+        ]
+      },
+      {
+        "label": "song_request",
+        "count": 1,
+        "dimension": "audience_behavior_signals",
+        "example_comment_ids": [
+          "c08"
+        ]
+      },
+      {
+        "label": "poor_pacing",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c09"
+        ]
+      }
+    ],
+    "contradictory_responses": [
+      "Mixed viewer reception: 3 creative appreciation signals alongside 1 negative feedback signals.",
+      "Viewers praised payoff while criticizing opening or mid-video pacing."
+    ],
+    "caveats": [
+      "Comments represent self-selected vocal viewers, not universal audience sentiment.",
+      "Fandom attachment, meme repetition, and comment-ranking bias may inflate positive counts.",
+      "Small sample size (n=4): treat audience signals as directional evidence only."
+    ]
+  }
+}

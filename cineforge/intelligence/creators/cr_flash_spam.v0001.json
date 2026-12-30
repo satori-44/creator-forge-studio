@@ -1,0 +1,33 @@
+{
+  "entity_id": "cr_flash_spam",
+  "category": "creators",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "2c5b3e609d8984b66ef8637680745ae129613765a34a6b8e0fed4121b691dbfc",
+  "data": {
+    "creator_id": "cr_flash_spam",
+    "platform": "tiktok",
+    "username": "flash.spam.edits",
+    "display_name": "Flash Spam",
+    "profile_url": "https://www.tiktok.com/@flash.spam.edits",
+    "bio": "Daily edits #fyp",
+    "follower_count": 210000,
+    "niches": [
+      "hardtekk edits",
+      "velocity edits"
+    ],
+    "known_video_ids": [
+      "vid_wk_006",
+      "vid_wk_007"
+    ],
+    "recurring_style_tags": [
+      "heavy-shake",
+      "flash-overlays"
+    ],
+    "consistency_score": 27.13,
+    "creator_rank": 4,
+    "evidence_appearances": 106,
+    "observation_date": "2026-12-15T05:04:34Z",
+    "source_provider": "manual_reference_submission"
+  }
+}

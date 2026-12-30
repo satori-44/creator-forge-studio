@@ -1,0 +1,37 @@
+{
+  "vid_exc_001": [
+    { "comment_id": "c01", "text": "The buildup before that drop gave me chills, the transition was insane", "like_count": 420, "reply_count": 12 },
+    { "comment_id": "c02", "text": "I watched this 20 times already, I felt that ending", "like_count": 310, "reply_count": 5 },
+    { "comment_id": "c03", "text": "Bro cooked with the beat sync and music fits perfectly @friend_handle email me test@example.com", "like_count": 215, "reply_count": 4 },
+    { "comment_id": "c04", "text": "What movie is this? Need a part 2", "like_count": 95, "reply_count": 8 },
+    { "comment_id": "c05", "text": "W", "like_count": 12, "reply_count": 0 }
+  ],
+  "vid_exc_002": [
+    { "comment_id": "c06", "text": "This scene hits different, cried at the final shot", "like_count": 510, "reply_count": 15 },
+    { "comment_id": "c07", "text": "Told a whole story in 15 seconds, the music fits perfectly", "like_count": 280, "reply_count": 3 },
+    { "comment_id": "c08", "text": "What song name is this? Saved immediately", "like_count": 140, "reply_count": 9 },
+    { "comment_id": "c09", "text": "The first scene was better than the middle bit though", "like_count": 22, "reply_count": 2 }
+  ],
+  "vid_emg_003": [
+    { "comment_id": "c10", "text": "That drop hit so hard on beat, tutorial please", "like_count": 190, "reply_count": 6 },
+    { "comment_id": "c11", "text": "Bro cooked, on repeat all day", "like_count": 145, "reply_count": 2 },
+    { "comment_id": "c12", "text": "Love this character, the anticipation buildup was clean", "like_count": 88, "reply_count": 1 }
+  ],
+  "vid_ord_004": [
+    { "comment_id": "c13", "text": "Nice", "like_count": 15, "reply_count": 0 },
+    { "comment_id": "c14", "text": "Good scenes but pacing feels a bit flat", "like_count": 19, "reply_count": 1 }
+  ],
+  "vid_wk_006": [
+    { "comment_id": "c15", "text": "Too many effects and flashing gave me a headache", "like_count": 130, "reply_count": 11 },
+    { "comment_id": "c16", "text": "Off beat and random clips, makes no sense", "like_count": 85, "reply_count": 4 },
+    { "comment_id": "c17", "text": "Totally smooth lol /s", "like_count": 42, "reply_count": 2 }
+  ],
+  "vid_wk_007": [
+    { "comment_id": "c18", "text": "Over-edited shake is too much, awkward transition everywhere", "like_count": 98, "reply_count": 6 },
+    { "comment_id": "c19", "text": "Missed the drop and confusing narrative", "like_count": 61, "reply_count": 2 }
+  ],
+  "vid_exp_008": [
+    { "comment_id": "c20", "text": "Seamless match cut and velocity flow, how did you do that?", "like_count": 220, "reply_count": 14 },
+    { "comment_id": "c21", "text": "Rewatched 10 times, the ending hit", "like_count": 165, "reply_count": 3 }
+  ]
+}

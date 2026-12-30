@@ -1,0 +1,49 @@
+{
+  "entity_id": "CF-VD-004",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T09:01:00Z",
+  "content_sha256": "e7c4ff9bdd52b984d5b394389ea2df8fda4d9d79b9bd49487a1f4ca66cc38936",
+  "data": {
+    "principle_id": "CF-VD-004",
+    "version": 1,
+    "title": "Preserve Cinematographic Framing (Square 1:1 / 4:5 / Widescreen 16:9)",
+    "technique": "Deliver cinema edits in 1:1 (1080x1080), 4:5 (1080x1352), or native 16:9 (1920x1080) instead of cropping widescreen cinema into 9:16.",
+    "purpose": "Preserve cinematographic blocking, eye-lines, scale, and visual composition.",
+    "when_appropriate": "All Hollywood, widescreen film, and anime edits.",
+    "when_to_avoid": "Skip only when source footage was natively shot vertical 9:16.",
+    "musical_conditions": "Universal across all music genres.",
+    "storytelling_conditions": "Scene blocking and negative space contribute to visual meaning.",
+    "visual_conditions": "Widescreen cinema masters (1.85:1 / 2.39:1 / 16:9).",
+    "supporting_audience_responses": [
+      "0/9 elite TikTok movie editors used cropped 9:16; 7/9 used 1:1 square, 1/9 used 4:5, 1/9 (@areqaep) used 24fps 16:9"
+    ],
+    "observed_exceptions": [
+      "Vertical-native smartphone films."
+    ],
+    "test_protocol": "Compare 1:1 / 16:9 framing vs cropped 9:16 across unseen cinema clips.",
+    "source_pattern_ids": [
+      "pat_90mp4_preserve_framing"
+    ],
+    "supporting_video_ids": [
+      "ttref_7532971668369657110",
+      "ttref_7710817688842554646",
+      "ttref_7717704594226154772"
+    ],
+    "independent_creator_count": 9,
+    "scope": "universal",
+    "validation_stage": "VERSIONED_KNOWLEDGE",
+    "benchmark_summary": {
+      "benchmark_run_id": "bench_020a64df9e2a",
+      "passed": true,
+      "storytelling_delta": 0.112,
+      "music_sync_delta": 0.096,
+      "shot_selection_delta": 0.12,
+      "human_preference_win_rate": 0.874,
+      "cross_genre_pass_rate": 1.0,
+      "regressions_detected": []
+    },
+    "created_at": "2026-12-15T09:01:00Z",
+    "updated_at": "2026-12-15T09:01:00Z"
+  }
+}

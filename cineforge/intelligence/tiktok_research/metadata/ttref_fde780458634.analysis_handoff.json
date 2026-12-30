@@ -1,0 +1,254 @@
+{
+  "reference_id": "ttref_fde780458634",
+  "creator_username": "gonjutsu",
+  "platform_video_id": "7713236750184860934",
+  "video_url": "https://www.tiktok.com/@gonjutsu/video/7713236750184860934",
+  "analyzed_at": "2026-12-15T08:58:29Z",
+  "metrics_snapshot": {
+    "collected_at": "2026-12-15T08:42:13Z",
+    "video_age_days": 16.74,
+    "views": 190900,
+    "likes": 20100,
+    "comments": 50,
+    "shares": 410,
+    "saves": null,
+    "relative_engagement_rate": 0.1077,
+    "share_rate": 0.00215,
+    "comment_rate": 0.00026,
+    "views_to_followers_ratio": 0.062
+  },
+  "stream_info": {
+    "duration_sec": 13.397914,
+    "fps": 60.0,
+    "width": 1080,
+    "height": 1080
+  },
+  "thumbnail_path": "cineforge/intelligence/tiktok_research/thumbnails/shot_b30c32a6fd74.jpg",
+  "shot_analysis": {
+    "video_id": "ttref_fde780458634",
+    "detector_backend": "ffmpeg_scdet",
+    "fps": 60.0,
+    "duration_seconds": 13.398,
+    "shot_count": 3,
+    "cut_count": 2,
+    "cuts_per_minute": 8.96,
+    "avg_shot_duration_sec": 4.466,
+    "median_shot_duration_sec": 6.4,
+    "min_shot_duration_sec": 0.467,
+    "max_shot_duration_sec": 6.531,
+    "shots": [
+      {
+        "shot_id": "shot_45be52c16879",
+        "video_id": "ttref_fde780458634",
+        "shot_index": 0,
+        "start_sec": 0.0,
+        "end_sec": 6.4,
+        "duration_sec": 6.4,
+        "start_frame": 0,
+        "end_frame": 384,
+        "transition_in": "opening",
+        "segment_id": "seg_45be52c16879",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_b30c32a6fd74",
+        "video_id": "ttref_fde780458634",
+        "shot_index": 1,
+        "start_sec": 6.4,
+        "end_sec": 6.867,
+        "duration_sec": 0.467,
+        "start_frame": 384,
+        "end_frame": 412,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_45be52c16879",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_edad76206281",
+        "video_id": "ttref_fde780458634",
+        "shot_index": 2,
+        "start_sec": 6.867,
+        "end_sec": 13.398,
+        "duration_sec": 6.531,
+        "start_frame": 412,
+        "end_frame": 804,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_45be52c16879",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      }
+    ]
+  },
+  "audio_analysis": {
+    "video_id": "ttref_fde780458634",
+    "audio_backend": "numpy_wav_rms",
+    "bpm": 133.33,
+    "duration_seconds": 13.398,
+    "beat_count": 18,
+    "beat_timestamps": [
+      1.1,
+      1.599,
+      5.947,
+      6.447,
+      6.897,
+      7.347,
+      7.796,
+      8.296,
+      8.746,
+      9.196,
+      9.446,
+      10.145,
+      10.595,
+      11.045,
+      11.495,
+      11.995,
+      12.444,
+      12.894
+    ],
+    "drop_timestamps": [
+      5.947,
+      8.746,
+      11.495
+    ],
+    "cut_count": 2,
+    "beat_aligned_cut_count": 2,
+    "beat_sync_ratio": 1.0,
+    "musical_sync_score": 75.0,
+    "drop_anticipation_observed": false,
+    "drop_alignment_details": [
+      {
+        "drop_timestamp_sec": 5.947,
+        "preceding_shot_duration_sec": 6.4,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      },
+      {
+        "drop_timestamp_sec": 8.746,
+        "preceding_shot_duration_sec": 6.531,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      },
+      {
+        "drop_timestamp_sec": 11.495,
+        "preceding_shot_duration_sec": 6.531,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      }
+    ]
+  },
+  "visual_analysis": {
+    "video_id": "ttref_fde780458634",
+    "creator_id": "gonjutsu",
+    "niche": "cinematic_movie_edits",
+    "cohort": "exceptional",
+    "duration_seconds": 13.398,
+    "opening_hook": {
+      "first_shot_duration_sec": 6.4,
+      "first_major_visual_event_sec": 6.4,
+      "hook_type": "slow_establishing_hook"
+    },
+    "pacing_profile": {
+      "shot_count": 3,
+      "cuts_per_minute": 8.96,
+      "avg_shot_duration_sec": 4.466,
+      "pacing_stddev_sec": 2.828,
+      "fast_shot_count": 1,
+      "emotional_hold_count": 2
+    },
+    "visual_treatment": {
+      "color_treatment": "unspecified",
+      "typography": "none",
+      "non_hard_transition_count": 0,
+      "speed_ramp_shot_count": 0
+    },
+    "ending_structure": {
+      "ending_shot_duration_sec": 6.531,
+      "ending_type": "lingering_payoff"
+    },
+    "videorag_segment_ids": [
+      "seg_45be52c16879"
+    ],
+    "observed_techniques": [
+      {
+        "technique_key": "dynamic_pacing_contrast",
+        "description": "Deliberate contrast between sustained emotional shots (>=1.6s) and rapid kinetic cuts (<=0.65s).",
+        "start_sec": 0.0,
+        "end_sec": 6.867,
+        "shot_id": "shot_45be52c16879",
+        "segment_id": "seg_45be52c16879"
+      },
+      {
+        "technique_key": "tight_beat_synchronization",
+        "description": "At least 65% of shot cuts align within +/-120ms of musical beats.",
+        "start_sec": 6.4,
+        "end_sec": 13.398,
+        "shot_id": "shot_b30c32a6fd74",
+        "segment_id": "seg_45be52c16879"
+      },
+      {
+        "technique_key": "resonant_ending_hold",
+        "description": "Final shot holds >=1.5s to allow emotional or narrative landing.",
+        "start_sec": 6.867,
+        "end_sec": 13.398,
+        "shot_id": "shot_edad76206281",
+        "segment_id": "seg_45be52c16879"
+      }
+    ],
+    "inferred_intentions": [
+      {
+        "intention": "balance_emotional_legibility_with_kinetic_impact",
+        "basis": "dynamic_pacing_contrast",
+        "confidence": 0.74
+      }
+    ],
+    "distinction_note": "observed_techniques are directly measured; inferred_intentions are interpretive hypotheses."
+  },
+  "videorag_index": {
+    "video_id": "ttref_fde780458634",
+    "encoder_name": "siglip-so400m-apache2",
+    "commercial_mode": true,
+    "segment_duration_sec": 30.0,
+    "segment_count": 1,
+    "segments": [
+      {
+        "segment_id": "seg_45be52c16879",
+        "video_id": "ttref_fde780458634",
+        "segment_index": 0,
+        "start_sec": 0.0,
+        "end_sec": 13.398,
+        "rough_sample_timestamps": [
+          0.0,
+          3.35,
+          6.7,
+          10.05
+        ],
+        "fine_sample_timestamps": [
+          0.0,
+          1.34,
+          2.68,
+          4.02,
+          5.36,
+          6.7,
+          8.04,
+          9.38,
+          10.72,
+          12.06
+        ],
+        "visual_description": "Contextual segment 1/1 of 'LOST FOREVER #movie #edit #cartoon #kungfupanda': LOST FOREVER #movie #edit #cartoon #kungfupanda",
+        "transcript": "",
+        "entities": [
+          "LOST",
+          "FOREVER",
+          "cartoon",
+          "kungfupanda"
+        ],
+        "emotional_beat": "complete_arc"
+      }
+    ]
+  }
+}

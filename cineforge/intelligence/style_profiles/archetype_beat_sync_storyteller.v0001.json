@@ -1,0 +1,26 @@
+{
+  "entity_id": "archetype_beat_sync_storyteller",
+  "category": "style_profiles",
+  "version": 1,
+  "recorded_at": "2026-12-15T09:01:00Z",
+  "content_sha256": "5e154bef3ded4e010d6ec6f30b3e3e20b7f44dfe9943f2b2f1941059751e4fd5",
+  "data": {
+    "profile_id": "archetype_beat_sync_storyteller",
+    "name": "Tight Beat-Sync Storyteller (43-62 cpm, 17-21s, 30-60fps)",
+    "verified_creators": [
+      "@rafa_martinez0297",
+      "@cooleditboy",
+      "@sae.tsh1",
+      "@va1tedits",
+      "@slaxeditz"
+    ],
+    "measured_medians": {
+      "cuts_per_min": 52.4,
+      "duration_sec": 17.7,
+      "opening_sec": 3.56,
+      "ending_sec": 1.82,
+      "beat_sync_pct": 63.5
+    },
+    "observed_at": "2026-12-15T09:01:00Z"
+  }
+}

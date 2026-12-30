@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn>=0.34
+requests>=2.32
+yt-dlp>=2025.1.1
+python-multipart>=0.0.20
+kokoro-onnx>=0.4
+soundfile>=0.12
+numpy>=1.26
+curl-cffi>=0.10

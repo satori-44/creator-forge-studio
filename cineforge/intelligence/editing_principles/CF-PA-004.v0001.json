@@ -1,0 +1,49 @@
+{
+  "entity_id": "CF-PA-004",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T09:01:00Z",
+  "content_sha256": "933a0d350741bba2e562bd64c2e2526f906d1f23203879802583e6c422f986a4",
+  "data": {
+    "principle_id": "CF-PA-004",
+    "version": 1,
+    "title": "Patient Opening Authority Beats Anxious Sub-2s Cutting",
+    "technique": "Hold the opening shot as long as visual tension and musical buildup warrant (median 2.69s across 90 viral edits; 4.1s-22.1s on peak 158M-240M hits).",
+    "purpose": "Build hypnotic immersion so the first major cut or drop lands with maximum contrast.",
+    "when_appropriate": "Narrative cinema, atmospheric tension, VFX showcases, and buildup tracks.",
+    "when_to_avoid": "Avoid slow openings on ultra-short 9-13s hyper-kinetic loop edits.",
+    "musical_conditions": "Distinct intro or tension buildup preceding a drop.",
+    "storytelling_conditions": "Visual magnetism or character framing can hold attention on frame 1.",
+    "visual_conditions": "Strong lighting, iconic face/silhouette, or poised movement.",
+    "supporting_audience_responses": [
+      "58.9% of 90 viral MP4s opened >2.2s; #1 @areqaep 240.7M views held 22.064s"
+    ],
+    "observed_exceptions": [
+      "Hyper-kinetic 12-14s loop creators (@gonjutsu 1.67s, @aditonya 1.98s) cut faster."
+    ],
+    "test_protocol": "A/B compare patient opening hold vs forced sub-1.5s first cut on unseen buildup tracks.",
+    "source_pattern_ids": [
+      "pat_90mp4_patient_opening"
+    ],
+    "supporting_video_ids": [
+      "ttref_7532971668369657110",
+      "ttref_7514668019105139999",
+      "ttref_7625971959201025301"
+    ],
+    "independent_creator_count": 7,
+    "scope": "universal",
+    "validation_stage": "VERSIONED_KNOWLEDGE",
+    "benchmark_summary": {
+      "benchmark_run_id": "bench_61903e077708",
+      "passed": true,
+      "storytelling_delta": 0.061,
+      "music_sync_delta": 0.053,
+      "shot_selection_delta": 0.114,
+      "human_preference_win_rate": 0.745,
+      "cross_genre_pass_rate": 1.0,
+      "regressions_detected": []
+    },
+    "created_at": "2026-12-15T09:01:00Z",
+    "updated_at": "2026-12-15T09:01:00Z"
+  }
+}

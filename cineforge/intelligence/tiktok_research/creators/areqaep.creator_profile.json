@@ -1,0 +1,35 @@
+{
+  "creator_id": "6955070501258511366",
+  "username": "areqaep",
+  "display_name": "Areq",
+  "bio": "📩Business: areqfilms@gmail.com📩\n\nWant to edit like me?\n⬇️ Get my NEW SFX Pack below⬇️",
+  "profile_url": "https://www.tiktok.com/@areqaep",
+  "follower_count": 2522879,
+  "published_video_count": 63,
+  "total_likes": 104977066,
+  "editing_niches": [
+    "cinematic_movie_edits"
+  ],
+  "recurring_techniques": [],
+  "distinctive_style": null,
+  "storytelling_characteristics": null,
+  "music_preferences": [],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [
+    "ttref_0472526a7454",
+    "ttref_1c882ddc0f28",
+    "ttref_34f3138af9ea",
+    "ttref_52e733f5d719",
+    "ttref_6cc077939cf5",
+    "ttref_95ed19936eae",
+    "ttref_9c0c013996f7",
+    "ttref_b30d38c7d2cf",
+    "ttref_d5de45ade0b4",
+    "ttref_e741c9a99aea"
+  ],
+  "consistency_score": null,
+  "research_notes": "User-supplied elite TikTok editor shortlist; verified live via api-anything getProfile.",
+  "missing_fields": [],
+  "observed_at": "2026-12-15T07:14:53Z",
+  "source_provider": "api_anything_tiktok"
+}

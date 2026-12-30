@@ -1,0 +1,18 @@
+{
+  "format": "effectcraft.animationPresets/1",
+  "notes": "Original free Creator Forge motion presets. Key times are seconds from the current layer time. Transitions are built from EffectCraft layer transforms and native transition effects. CC0 1.0.",
+  "presets": [
+    {"id":"cfFadeIn","name":"CF · Soft Fade In","category":"Transitions","direction":"in","description":"Gentle half-second opacity fade.","layer":{"keys":{"transform/opacity":[[0,0],[0.5,100]]},"ease":true}},
+    {"id":"cfFadeOut","name":"CF · Soft Fade Out","category":"Transitions","direction":"out","description":"Gentle half-second opacity fade out.","layer":{"keys":{"transform/opacity":[[0,100],[0.5,0]]},"ease":true}},
+    {"id":"cfPushInLeft","name":"CF · Push In Left","category":"Transitions","direction":"in","description":"Layer sweeps in from the left with a slight scale settle.","layer":{"keys":{"transform/position":[[0,[-1920,540]],[0.55,[960,540]]],"transform/scale":[[0,108],[0.55,100]]},"ease":true}},
+    {"id":"cfPushOutRight","name":"CF · Push Out Right","category":"Transitions","direction":"out","description":"Layer pushes out to the right with a slight scale lift.","layer":{"keys":{"transform/position":[[0,[960,540]],[0.55,[2880,540]]],"transform/scale":[[0,100],[0.55,108]]},"ease":true}},
+    {"id":"cfZoomReveal","name":"CF · Zoom Reveal","category":"Transitions","direction":"in","description":"Fast centered zoom with an eased settle.","layer":{"keys":{"transform/scale":[[0,138],[0.48,100]],"transform/opacity":[[0,0],[0.12,100]]},"ease":true}},
+    {"id":"cfZoomExit","name":"CF · Zoom Exit","category":"Transitions","direction":"out","description":"Centered zoom exit with a short fade.","layer":{"keys":{"transform/scale":[[0,100],[0.48,138]],"transform/opacity":[[0.3,100],[0.48,0]]},"ease":true}},
+    {"id":"cfWhipLeft","name":"CF · Whip Left","category":"Transitions","direction":"in","description":"Directional left sweep using a soft linear wipe.","effects":[{"effect":"ec.transition.linearwipe","set":{"angle":270,"feather":70},"keys":{"completion":[[0,100],[0.62,0]]},"ease":true}]},
+    {"id":"cfWhipRight","name":"CF · Whip Right","category":"Transitions","direction":"in","description":"Directional right sweep using a soft linear wipe.","effects":[{"effect":"ec.transition.linearwipe","set":{"angle":90,"feather":70},"keys":{"completion":[[0,100],[0.62,0]]},"ease":true}]},
+    {"id":"cfIrisReveal","name":"CF · Iris Reveal","category":"Transitions","direction":"in","description":"Soft radial iris reveal.","effects":[{"effect":"ec.transition.radialwipe","set":{"wipe":1,"feather":18},"keys":{"completion":[[0,100],[0.72,0]]},"ease":true}]},
+    {"id":"cfMosaicReveal","name":"CF · Mosaic Reveal","category":"Transitions","direction":"in","description":"Soft tile dissolve reveal.","effects":[{"effect":"ec.transition.blockdissolve","set":{"blockWidth":36,"blockHeight":36,"feather":12},"keys":{"completion":[[0,100],[0.9,0]]},"ease":true}]},
+    {"id":"cfVenetianReveal","name":"CF · Venetian Reveal","category":"Transitions","direction":"in","description":"Vertical slat reveal with a soft edge.","effects":[{"effect":"ec.transition.venetian","set":{"direction":0,"width":52,"feather":5},"keys":{"completion":[[0,100],[0.72,0]]},"ease":true}]},
+    {"id":"cfCardFlip","name":"CF · Card Flip Reveal","category":"Transitions","direction":"in","description":"Grid-card transition for energetic montage moments.","effects":[{"effect":"ec.transition.cardwipe","set":{"rows":4,"columns":8,"flipAxis":1,"flipOrder":1,"transitionWidth":68},"keys":{"completion":[[0,100],[1.0,0]]},"ease":true}]}
+  ]
+}

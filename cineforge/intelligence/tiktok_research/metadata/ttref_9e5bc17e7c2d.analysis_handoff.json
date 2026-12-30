@@ -1,0 +1,469 @@
+{
+  "reference_id": "ttref_9e5bc17e7c2d",
+  "creator_username": "twinko_vfx",
+  "platform_video_id": "7674077832494058782",
+  "video_url": "https://www.tiktok.com/@twinko_vfx/video/7674077832494058782",
+  "analyzed_at": "2026-12-15T08:56:37Z",
+  "metrics_snapshot": {
+    "collected_at": "2026-12-15T08:34:34Z",
+    "video_age_days": 122.26,
+    "views": 7700000,
+    "likes": 753800,
+    "comments": 21400,
+    "shares": 72100,
+    "saves": null,
+    "relative_engagement_rate": 0.11004,
+    "share_rate": 0.00936,
+    "comment_rate": 0.00278,
+    "views_to_followers_ratio": 9.308
+  },
+  "stream_info": {
+    "duration_sec": 30.510998,
+    "fps": 60.0,
+    "width": 1080,
+    "height": 1080
+  },
+  "thumbnail_path": "cineforge/intelligence/tiktok_research/thumbnails/shot_ce0958e8fd8a.jpg",
+  "shot_analysis": {
+    "video_id": "ttref_9e5bc17e7c2d",
+    "detector_backend": "ffmpeg_scdet",
+    "fps": 60.0,
+    "duration_seconds": 30.511,
+    "shot_count": 13,
+    "cut_count": 12,
+    "cuts_per_minute": 23.6,
+    "avg_shot_duration_sec": 2.347,
+    "median_shot_duration_sec": 2.483,
+    "min_shot_duration_sec": 0.567,
+    "max_shot_duration_sec": 6.434,
+    "shots": [
+      {
+        "shot_id": "shot_f6614c107d45",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 0,
+        "start_sec": 0.0,
+        "end_sec": 3.833,
+        "duration_sec": 3.833,
+        "start_frame": 0,
+        "end_frame": 230,
+        "transition_in": "opening",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_7198493d2df1",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 1,
+        "start_sec": 3.833,
+        "end_sec": 10.267,
+        "duration_sec": 6.434,
+        "start_frame": 230,
+        "end_frame": 616,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_8f248d0e35dd",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 2,
+        "start_sec": 10.267,
+        "end_sec": 12.75,
+        "duration_sec": 2.483,
+        "start_frame": 616,
+        "end_frame": 765,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_d9166915e88b",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 3,
+        "start_sec": 12.75,
+        "end_sec": 15.317,
+        "duration_sec": 2.567,
+        "start_frame": 765,
+        "end_frame": 919,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_d88b439952a7",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 4,
+        "start_sec": 15.317,
+        "end_sec": 16.583,
+        "duration_sec": 1.266,
+        "start_frame": 919,
+        "end_frame": 995,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_f2b0e57a4769",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 5,
+        "start_sec": 16.583,
+        "end_sec": 17.15,
+        "duration_sec": 0.567,
+        "start_frame": 995,
+        "end_frame": 1029,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_ce0958e8fd8a",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 6,
+        "start_sec": 17.15,
+        "end_sec": 17.783,
+        "duration_sec": 0.633,
+        "start_frame": 1029,
+        "end_frame": 1067,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_c525a2743ae7",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 7,
+        "start_sec": 17.783,
+        "end_sec": 20.317,
+        "duration_sec": 2.534,
+        "start_frame": 1067,
+        "end_frame": 1219,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_b48db98a7316",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 8,
+        "start_sec": 20.317,
+        "end_sec": 22.8,
+        "duration_sec": 2.483,
+        "start_frame": 1219,
+        "end_frame": 1368,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_e1159447e696",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 9,
+        "start_sec": 22.8,
+        "end_sec": 25.367,
+        "duration_sec": 2.567,
+        "start_frame": 1368,
+        "end_frame": 1522,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_324e1d02b7a8",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 10,
+        "start_sec": 25.367,
+        "end_sec": 26.633,
+        "duration_sec": 1.266,
+        "start_frame": 1522,
+        "end_frame": 1598,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_4c507f8cc70b",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 11,
+        "start_sec": 26.633,
+        "end_sec": 27.2,
+        "duration_sec": 0.567,
+        "start_frame": 1598,
+        "end_frame": 1632,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      },
+      {
+        "shot_id": "shot_1599d1dffe50",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "shot_index": 12,
+        "start_sec": 27.2,
+        "end_sec": 30.511,
+        "duration_sec": 3.311,
+        "start_frame": 1632,
+        "end_frame": 1831,
+        "transition_in": "hard_cut",
+        "segment_id": "seg_f6614c107d45",
+        "camera_motion": "unknown",
+        "speed_profile": "normal"
+      }
+    ]
+  },
+  "audio_analysis": {
+    "video_id": "ttref_9e5bc17e7c2d",
+    "audio_backend": "numpy_wav_rms",
+    "bpm": 100.0,
+    "duration_seconds": 30.511,
+    "beat_count": 44,
+    "beat_timestamps": [
+      0.05,
+      0.65,
+      1.349,
+      2.549,
+      3.398,
+      4.248,
+      4.498,
+      4.798,
+      5.348,
+      6.047,
+      6.647,
+      6.997,
+      7.447,
+      8.146,
+      8.896,
+      9.496,
+      10.645,
+      11.395,
+      11.995,
+      13.194,
+      14.044,
+      14.593,
+      15.243,
+      15.643,
+      15.893,
+      16.493,
+      16.792,
+      17.092,
+      17.342,
+      17.642,
+      18.442,
+      19.041,
+      20.791,
+      21.64,
+      22.89,
+      23.339,
+      24.189,
+      24.789,
+      25.388,
+      25.888,
+      26.688,
+      27.937,
+      28.637,
+      28.937
+    ],
+    "drop_timestamps": [
+      4.798,
+      7.647,
+      11.995,
+      16.493
+    ],
+    "cut_count": 12,
+    "beat_aligned_cut_count": 6,
+    "beat_sync_ratio": 0.5,
+    "musical_sync_score": 62.5,
+    "drop_anticipation_observed": true,
+    "drop_alignment_details": [
+      {
+        "drop_timestamp_sec": 4.798,
+        "preceding_shot_duration_sec": 6.434,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      },
+      {
+        "drop_timestamp_sec": 7.647,
+        "preceding_shot_duration_sec": 6.434,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      },
+      {
+        "drop_timestamp_sec": 11.995,
+        "preceding_shot_duration_sec": 2.483,
+        "post_drop_shot_duration_sec": 0.0,
+        "cut_aligned_to_drop": false,
+        "anticipation_hold_detected": false
+      },
+      {
+        "drop_timestamp_sec": 16.493,
+        "preceding_shot_duration_sec": 1.266,
+        "post_drop_shot_duration_sec": 0.567,
+        "cut_aligned_to_drop": true,
+        "anticipation_hold_detected": true
+      }
+    ]
+  },
+  "visual_analysis": {
+    "video_id": "ttref_9e5bc17e7c2d",
+    "creator_id": "twinko_vfx",
+    "niche": "cinematic_movie_edits",
+    "cohort": "exceptional",
+    "duration_seconds": 30.511,
+    "opening_hook": {
+      "first_shot_duration_sec": 3.833,
+      "first_major_visual_event_sec": 3.833,
+      "hook_type": "slow_establishing_hook"
+    },
+    "pacing_profile": {
+      "shot_count": 13,
+      "cuts_per_minute": 23.6,
+      "avg_shot_duration_sec": 2.347,
+      "pacing_stddev_sec": 1.56,
+      "fast_shot_count": 3,
+      "emotional_hold_count": 8
+    },
+    "visual_treatment": {
+      "color_treatment": "unspecified",
+      "typography": "none",
+      "non_hard_transition_count": 0,
+      "speed_ramp_shot_count": 0
+    },
+    "ending_structure": {
+      "ending_shot_duration_sec": 3.311,
+      "ending_type": "lingering_payoff"
+    },
+    "videorag_segment_ids": [
+      "seg_f6614c107d45",
+      "seg_1c6674ed3576"
+    ],
+    "observed_techniques": [
+      {
+        "technique_key": "pre_drop_anticipation_hold",
+        "description": "Sustained shot hold (>=1.2s) immediately before musical drop followed by tighter pacing.",
+        "start_sec": 15.227,
+        "end_sec": 16.493,
+        "shot_id": "shot_f6614c107d45",
+        "segment_id": "seg_f6614c107d45"
+      },
+      {
+        "technique_key": "high_energy_micro_cuts",
+        "description": "Cluster of short shots (<=0.65s) accelerating perceived kinetic energy.",
+        "start_sec": 16.583,
+        "end_sec": 27.2,
+        "shot_id": "shot_f2b0e57a4769",
+        "segment_id": "seg_f6614c107d45"
+      },
+      {
+        "technique_key": "dynamic_pacing_contrast",
+        "description": "Deliberate contrast between sustained emotional shots (>=1.6s) and rapid kinetic cuts (<=0.65s).",
+        "start_sec": 0.0,
+        "end_sec": 27.2,
+        "shot_id": "shot_f6614c107d45",
+        "segment_id": "seg_f6614c107d45"
+      },
+      {
+        "technique_key": "resonant_ending_hold",
+        "description": "Final shot holds >=1.5s to allow emotional or narrative landing.",
+        "start_sec": 27.2,
+        "end_sec": 30.511,
+        "shot_id": "shot_1599d1dffe50",
+        "segment_id": "seg_f6614c107d45"
+      }
+    ],
+    "inferred_intentions": [
+      {
+        "intention": "build_suspense_before_musical_release",
+        "basis": "pre_drop_anticipation_hold",
+        "confidence": 0.78
+      },
+      {
+        "intention": "balance_emotional_legibility_with_kinetic_impact",
+        "basis": "dynamic_pacing_contrast",
+        "confidence": 0.74
+      }
+    ],
+    "distinction_note": "observed_techniques are directly measured; inferred_intentions are interpretive hypotheses."
+  },
+  "videorag_index": {
+    "video_id": "ttref_9e5bc17e7c2d",
+    "encoder_name": "siglip-so400m-apache2",
+    "commercial_mode": true,
+    "segment_duration_sec": 30.0,
+    "segment_count": 2,
+    "segments": [
+      {
+        "segment_id": "seg_f6614c107d45",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "segment_index": 0,
+        "start_sec": 0.0,
+        "end_sec": 30.0,
+        "rough_sample_timestamps": [
+          0.0,
+          7.5,
+          15.0,
+          22.5
+        ],
+        "fine_sample_timestamps": [
+          0.0,
+          3.0,
+          6.0,
+          9.0,
+          12.0,
+          15.0,
+          18.0,
+          21.0,
+          24.0,
+          27.0
+        ],
+        "visual_description": "Contextual segment 1/2 of 'The Dababy trend is back‼️🕺@𐌅𐌉𐌋𐌉ރ || #fortnite #dababy #trending #edit #viraledit ': The Dababy trend is back‼️🕺@𐌅𐌉𐌋𐌉ރ || #fortnite #dababy #trending #edit #viraledit",
+        "transcript": "",
+        "entities": [
+          "Dababy",
+          "trend",
+          "back",
+          "fortnite",
+          "trending",
+          "viraledit"
+        ],
+        "emotional_beat": "hook_and_setup"
+      },
+      {
+        "segment_id": "seg_1c6674ed3576",
+        "video_id": "ttref_9e5bc17e7c2d",
+        "segment_index": 1,
+        "start_sec": 30.0,
+        "end_sec": 30.511,
+        "rough_sample_timestamps": [
+          30.0
+        ],
+        "fine_sample_timestamps": [
+          30.0,
+          30.5
+        ],
+        "visual_description": "Contextual segment 2/2 of 'The Dababy trend is back‼️🕺@𐌅𐌉𐌋𐌉ރ || #fortnite #dababy #trending #edit #viraledit ': The Dababy trend is back‼️🕺@𐌅𐌉𐌋𐌉ރ || #fortnite #dababy #trending #edit #viraledit",
+        "transcript": "",
+        "entities": [
+          "Dababy",
+          "trend",
+          "back",
+          "fortnite",
+          "trending",
+          "viraledit"
+        ],
+        "emotional_beat": "climax_and_payoff"
+      }
+    ]
+  }
+}

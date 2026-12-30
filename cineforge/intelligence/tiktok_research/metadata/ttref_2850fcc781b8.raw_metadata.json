@@ -1,0 +1,51 @@
+{
+  "video_id": "7696447380673137953",
+  "creator_id": "dxntvx",
+  "username": "dxntvx",
+  "display_name": "DXNTVX",
+  "platform": "tiktok",
+  "source_url": "https://www.tiktok.com/@dxntvx/video/7696447380673137953",
+  "title": "Drop soon #edit #hardtekk #tuff #movie #turtles ",
+  "description": "Drop soon #edit #hardtekk #tuff #movie #turtles ",
+  "duration_seconds": 14.0,
+  "music_title": "oryginalny dźwięk",
+  "hashtags": [
+    "edit",
+    "hardtekk",
+    "tuff",
+    "movie",
+    "turtles"
+  ],
+  "metrics": {
+    "views": 1200000,
+    "likes": 182700,
+    "comments": 787,
+    "shares": 3546,
+    "saves": 28713
+  },
+  "source_provider": "api_anything_tiktok",
+  "raw": {
+    "videoId": "7696447380673137953",
+    "caption": "Drop soon #edit #hardtekk #tuff #movie #turtles ",
+    "createTime": "1791968805",
+    "author": "dxntvx",
+    "authorName": "DXNTVX",
+    "durationSec": 14,
+    "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/okdYVAmDqCR0k6UFEAA0mAE2EDSPfzmQeRIhDZ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797487200&x-signature=%2BnaHiDsz9KQIT8e9idQ2uWSwAwM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+    "plays": "1200000",
+    "likes": "182700",
+    "comments": "787",
+    "shares": "3546",
+    "saves": "28713",
+    "hashtags": [
+      "edit",
+      "hardtekk",
+      "tuff",
+      "movie",
+      "turtles"
+    ],
+    "music": "oryginalny dźwięk",
+    "musicAuthor": "DXNTVX",
+    "location": "PL"
+  }
+}

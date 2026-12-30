@@ -1,0 +1,35 @@
+{
+  "creator_id": "6979626146510636034",
+  "username": "gonjutsu",
+  "display_name": "gonjutsu",
+  "bio": "ABOUT ADS DM\nAfter Effects",
+  "profile_url": "https://www.tiktok.com/@gonjutsu",
+  "follower_count": 3074293,
+  "published_video_count": 2956,
+  "total_likes": 299549173,
+  "editing_niches": [
+    "cinematic_movie_edits"
+  ],
+  "recurring_techniques": [],
+  "distinctive_style": null,
+  "storytelling_characteristics": null,
+  "music_preferences": [],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [
+    "ttref_0cdf6f2ce0e6",
+    "ttref_18e09100caa0",
+    "ttref_3e6289326821",
+    "ttref_78fc2c62a6c4",
+    "ttref_ad78343dc620",
+    "ttref_c1f0f7c533dd",
+    "ttref_f34c7eb52c13",
+    "ttref_fbb2ada884f9",
+    "ttref_fcf178cdb2e6",
+    "ttref_fde780458634"
+  ],
+  "consistency_score": null,
+  "research_notes": "User-supplied elite TikTok editor shortlist; verified live via api-anything getProfile.",
+  "missing_fields": [],
+  "observed_at": "2026-12-15T07:14:46Z",
+  "source_provider": "api_anything_tiktok"
+}

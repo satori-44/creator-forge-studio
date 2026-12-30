@@ -1,0 +1,24 @@
+{
+  "entity_id": "archetype_hyper_kinetic_loop",
+  "category": "style_profiles",
+  "version": 1,
+  "recorded_at": "2026-12-15T09:01:00Z",
+  "content_sha256": "f2f85bb3062a1578819954599b4380435206602eb8194cc580cb04ee9749a50d",
+  "data": {
+    "profile_id": "archetype_hyper_kinetic_loop",
+    "name": "Hyper-Kinetic Loop Machine (88-94 cpm, 12-15s, 60fps, 1:1)",
+    "verified_creators": [
+      "@aditonya",
+      "@gonjutsu"
+    ],
+    "measured_medians": {
+      "cuts_per_min": 90.9,
+      "duration_sec": 13.6,
+      "opening_sec": 1.82,
+      "ending_sec": 0.76,
+      "fps": 60,
+      "resolution": "1080x1080"
+    },
+    "observed_at": "2026-12-15T09:01:00Z"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "entity_id": "cr_nova_velocity",
+  "category": "creators",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "72f0029b559b04b76dd001b1f1a93f3102ead7643866a698f6b6d6b856d09ec3",
+  "data": {
+    "creator_id": "cr_nova_velocity",
+    "platform": "tiktok",
+    "username": "nova.velocity",
+    "display_name": "Nova Velocity",
+    "profile_url": "https://www.tiktok.com/@nova.velocity",
+    "bio": "New editor exploring phonk & villain storytelling",
+    "follower_count": 11500,
+    "niches": [
+      "villain edits"
+    ],
+    "known_video_ids": [
+      "vid_emg_003"
+    ],
+    "recurring_style_tags": [
+      "beat-sync",
+      "pre-drop-hold",
+      "selective-ramp"
+    ],
+    "consistency_score": 77.68,
+    "creator_rank": 1,
+    "evidence_appearances": 39,
+    "observation_date": "2026-12-15T05:04:34Z",
+    "source_provider": "manual_reference_submission"
+  }
+}

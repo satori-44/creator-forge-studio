@@ -1,0 +1,82 @@
+{
+  "entity_id": "vid_exp_008",
+  "category": "audience_insights",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:35Z",
+  "content_sha256": "30c1015d48ee17903963b00a44fd4c8090c218e130a64ed46f59917e2df6a14f",
+  "data": {
+    "analysis_id": "aud_1a33aae5b87c",
+    "video_id": "vid_exp_008",
+    "analyzed_at": "2026-12-15T05:04:34Z",
+    "source_provider": "user_comment_export",
+    "sample_size": 2,
+    "meaningful_comment_count": 2,
+    "filtered_low_signal_count": 0,
+    "sarcasm_flagged_count": 0,
+    "pii_scrubbed": true,
+    "dimensions": {
+      "emotional_response": {},
+      "creative_appreciation": {
+        "transition_quality": 1,
+        "motion_effects": 1
+      },
+      "narrative_response": {
+        "emotional_payoff": 1
+      },
+      "audience_behavior_signals": {
+        "tutorial_request": 1,
+        "replay_intention": 1
+      },
+      "negative_feedback": {}
+    },
+    "technique_specific_praise_ratio": 1.0,
+    "repeated_observations": [
+      {
+        "label": "transition_quality",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c20"
+        ]
+      },
+      {
+        "label": "motion_effects",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c20"
+        ]
+      },
+      {
+        "label": "emotional_payoff",
+        "count": 1,
+        "dimension": "narrative_response",
+        "example_comment_ids": [
+          "c21"
+        ]
+      },
+      {
+        "label": "tutorial_request",
+        "count": 1,
+        "dimension": "audience_behavior_signals",
+        "example_comment_ids": [
+          "c20"
+        ]
+      },
+      {
+        "label": "replay_intention",
+        "count": 1,
+        "dimension": "audience_behavior_signals",
+        "example_comment_ids": [
+          "c21"
+        ]
+      }
+    ],
+    "contradictory_responses": [],
+    "caveats": [
+      "Comments represent self-selected vocal viewers, not universal audience sentiment.",
+      "Fandom attachment, meme repetition, and comment-ranking bias may inflate positive counts.",
+      "Small sample size (n=2): treat audience signals as directional evidence only."
+    ]
+  }
+}

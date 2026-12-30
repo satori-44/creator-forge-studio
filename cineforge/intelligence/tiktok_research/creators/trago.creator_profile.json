@@ -1,0 +1,24 @@
+{
+  "creator_id": "15835309",
+  "username": "trago",
+  "display_name": "trago",
+  "bio": "",
+  "profile_url": "https://www.tiktok.com/@trago",
+  "follower_count": 9,
+  "published_video_count": 0,
+  "total_likes": 0,
+  "editing_niches": [],
+  "recurring_techniques": [],
+  "distinctive_style": null,
+  "storytelling_characteristics": null,
+  "music_preferences": [],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [],
+  "consistency_score": null,
+  "research_notes": "Discovered via read-only api-anything public profile lookup.",
+  "missing_fields": [
+    "bio"
+  ],
+  "observed_at": "2026-12-15T06:43:09Z",
+  "source_provider": "api_anything_tiktok"
+}

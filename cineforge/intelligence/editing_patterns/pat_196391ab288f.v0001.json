@@ -1,0 +1,69 @@
+{
+  "entity_id": "pat_196391ab288f",
+  "category": "editing_patterns",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:35Z",
+  "content_sha256": "35d223bb11ce454631a3b6aae50956fb7703e6921f9dbc39350782bf616f1455",
+  "data": {
+    "pattern_id": "pat_196391ab288f",
+    "pattern_name": "Pre-Drop Visual Anticipation Hold",
+    "description": "Hold a meaningful expression, environmental stillness, or character reveal (>=1.2s) immediately before a major musical drop, then tighten cut pacing on release.",
+    "category": "music_sync_and_suspense",
+    "classification": "repeated",
+    "supporting_references": [
+      "vid_emg_003",
+      "vid_exc_001",
+      "vid_exc_002",
+      "vid_exp_008"
+    ],
+    "independent_creator_count": 3,
+    "observation_timestamps": [
+      {
+        "video_id": "vid_exc_001",
+        "shot_id": "shot_0659edfab24f",
+        "segment_id": "seg_0659edfab24f",
+        "start_sec": 3.5,
+        "end_sec": 6.0
+      },
+      {
+        "video_id": "vid_exc_002",
+        "shot_id": "shot_18a03c085278",
+        "segment_id": "seg_18a03c085278",
+        "start_sec": 4.0,
+        "end_sec": 6.0
+      },
+      {
+        "video_id": "vid_emg_003",
+        "shot_id": "shot_90150554728f",
+        "segment_id": "seg_90150554728f",
+        "start_sec": 3.0,
+        "end_sec": 5.0
+      },
+      {
+        "video_id": "vid_exp_008",
+        "shot_id": "shot_79fa61e2d3ca",
+        "segment_id": "seg_79fa61e2d3ca",
+        "start_sec": 3.0,
+        "end_sec": 5.0
+      }
+    ],
+    "comparative_stats": {
+      "exceptional_rate": 1.0,
+      "ordinary_rate": 0.0,
+      "weak_rate": 0.0,
+      "discriminative_lift": 1.0
+    },
+    "audience_evidence": [
+      "creative_appreciation:beat_synchronization (n=3)",
+      "audience_behavior_signals:replay_intention (n=3)",
+      "narrative_response:emotional_payoff (n=3)",
+      "emotional_response:admiration (n=2)",
+      "emotional_response:satisfaction (n=2)"
+    ],
+    "exceptions": [
+      "Audience negative feedback observed alongside pattern: poor_pacing (n=1)."
+    ],
+    "confidence": 0.95,
+    "validation_status": "OBSERVED"
+  }
+}

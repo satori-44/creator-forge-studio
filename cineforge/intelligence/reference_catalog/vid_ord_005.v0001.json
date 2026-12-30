@@ -1,0 +1,38 @@
+{
+  "entity_id": "vid_ord_005",
+  "category": "reference_catalog",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "0e3060a04058c607f3638507bdc44a3789400920ccee54097ecabd900011886e",
+  "data": {
+    "video_id": "vid_ord_005",
+    "creator_id": "cr_vesper_frames",
+    "platform": "tiktok",
+    "source_url": "https://www.tiktok.com/@vesper.frames/video/7400000005",
+    "title": "Oppenheimer — Quick Dialogue Cut",
+    "description": "Average reach comparison video with steady mid-tempo cuts.",
+    "niche": "storytelling edits",
+    "cohort": "ordinary",
+    "duration_seconds": 12.0,
+    "music_title": "Clockwork Pulse",
+    "music_genre": "cinematic_orchestral",
+    "sound_id": "snd_clockwork",
+    "source_movie": "Oppenheimer",
+    "hashtags": [
+      "storytellingedit",
+      "oppenheimer"
+    ],
+    "published_at": "2026-11-17T10:00:00Z",
+    "discovered_at": "2026-12-15T05:04:34Z",
+    "local_media_path": null,
+    "media_sha256": null,
+    "provenance": {
+      "source_provider": "manual_reference_submission",
+      "acquisition_mode": "metadata_only",
+      "permission_status": "metadata_only",
+      "permission_reason": "Media download requires explicit authorization (license, owner consent, or approved research grant); falling back to metadata_only.",
+      "license_notes": "",
+      "retrieved_at": "2026-12-15T05:04:34Z"
+    }
+  }
+}

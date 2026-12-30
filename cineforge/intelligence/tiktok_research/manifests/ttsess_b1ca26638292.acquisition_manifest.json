@@ -1,0 +1,57 @@
+[
+  {
+    "reference_id": "ttref_cc2712184e93",
+    "source_url": "https://www.tiktok.com/@valefilmscut/video/7683259448147660064",
+    "acquisition_method": "api_anything",
+    "authorization_status": "metadata_only",
+    "download_status": "metadata_only",
+    "file_location": null,
+    "media_sha256": null,
+    "error_details": null,
+    "timestamp": "2026-12-15T06:25:05Z"
+  },
+  {
+    "reference_id": "ttref_05e74e499683",
+    "source_url": "https://www.tiktok.com/@valefilmscut/video/7706582028216585505",
+    "acquisition_method": "api_anything",
+    "authorization_status": "metadata_only",
+    "download_status": "metadata_only",
+    "file_location": null,
+    "media_sha256": null,
+    "error_details": null,
+    "timestamp": "2026-12-15T06:25:31Z"
+  },
+  {
+    "reference_id": "ttref_cd4af1d1f2c5",
+    "source_url": "https://www.tiktok.com/@valefilmscut/video/7710293665658326305",
+    "acquisition_method": "api_anything",
+    "authorization_status": "metadata_only",
+    "download_status": "failed",
+    "file_location": null,
+    "media_sha256": null,
+    "error_details": "api-anything tiktok.getVideo failed: login page instead of content",
+    "timestamp": "2026-12-15T06:25:38Z"
+  },
+  {
+    "reference_id": "ttref_1cd9422f764a",
+    "source_url": "https://www.tiktok.com/@valefilmscut/video/7698901506052869409",
+    "acquisition_method": "api_anything",
+    "authorization_status": "metadata_only",
+    "download_status": "failed",
+    "file_location": null,
+    "media_sha256": null,
+    "error_details": "api-anything tiktok.getVideo failed: login page instead of content",
+    "timestamp": "2026-12-15T06:26:07Z"
+  },
+  {
+    "reference_id": "ttref_a1084aa51385",
+    "source_url": "https://www.tiktok.com/@valefilmscut/video/7609060565100530966",
+    "acquisition_method": "api_anything",
+    "authorization_status": "metadata_only",
+    "download_status": "metadata_only",
+    "file_location": null,
+    "media_sha256": null,
+    "error_details": null,
+    "timestamp": "2026-12-15T06:26:43Z"
+  }
+]

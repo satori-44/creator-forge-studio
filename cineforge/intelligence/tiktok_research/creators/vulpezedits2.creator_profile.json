@@ -1,0 +1,26 @@
+{
+  "creator_id": "7154943886157431813",
+  "username": "vulpezedits2",
+  "display_name": "VulpezEdits_YT",
+  "bio": "🎬 I create fan edits (moved from @vedits_yt)\n-\n💎 YOUTUBE @VulpezEdits",
+  "profile_url": "https://www.tiktok.com/@vulpezedits2",
+  "follower_count": 66,
+  "published_video_count": 24,
+  "total_likes": 4558,
+  "editing_niches": [
+    "sound_design_edits"
+  ],
+  "recurring_techniques": [
+    "sound_redesign"
+  ],
+  "distinctive_style": "Sound redesign and anime/action impact",
+  "storytelling_characteristics": null,
+  "music_preferences": [],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [],
+  "consistency_score": null,
+  "research_notes": "Discovered via cross-platform YouTube editor description and verified live via api-anything TikTok getProfile.",
+  "missing_fields": [],
+  "observed_at": "2026-12-15T06:46:22Z",
+  "source_provider": "api_anything_tiktok"
+}

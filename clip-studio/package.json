@@ -1,0 +1,15 @@
+{
+  "name": "clipforge-stitch-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clipforge Node bridges: Google Stitch thumbnails, HyperFrames + GSAP motion graphics",
+  "type": "module",
+  "scripts": {
+    "stitch": "node stitch_bridge.mjs"
+  },
+  "dependencies": {
+    "@google/stitch-sdk": "latest",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.43"
+  }
+}

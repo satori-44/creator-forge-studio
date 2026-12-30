@@ -1,0 +1,24 @@
+{
+  "creator_id": "6915154177627014150",
+  "username": "captainevenn",
+  "display_name": "even",
+  "bio": "",
+  "profile_url": "https://www.tiktok.com/@captainevenn",
+  "follower_count": 19227,
+  "published_video_count": 75,
+  "total_likes": 2538708,
+  "editing_niches": [],
+  "recurring_techniques": [],
+  "distinctive_style": null,
+  "storytelling_characteristics": null,
+  "music_preferences": [],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [],
+  "consistency_score": null,
+  "research_notes": "Discovered via read-only api-anything public profile lookup.",
+  "missing_fields": [
+    "bio"
+  ],
+  "observed_at": "2026-12-15T06:42:51Z",
+  "source_provider": "api_anything_tiktok"
+}

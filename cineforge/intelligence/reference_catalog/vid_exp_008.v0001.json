@@ -1,0 +1,39 @@
+{
+  "entity_id": "vid_exp_008",
+  "category": "reference_catalog",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "bcf21bcafc3d58afce5efe6be05ccbb41155147b1ddde22fb41bae379cf17fd4",
+  "data": {
+    "video_id": "vid_exp_008",
+    "creator_id": "cr_vesper_frames",
+    "platform": "tiktok",
+    "source_url": "https://www.tiktok.com/@vesper.frames/video/7400000008",
+    "title": "Spider-Verse — Experimental Aspect Ratio & Match Cut",
+    "description": "Experimental frame-rate shifts and selective speed ramps.",
+    "niche": "experimental editing",
+    "cohort": "experimental",
+    "duration_seconds": 13.0,
+    "music_title": "Prism Drift",
+    "music_genre": "experimental_electronic",
+    "sound_id": "snd_prism_drift",
+    "source_movie": "Spider-Man: Across the Spider-Verse",
+    "hashtags": [
+      "experimentaledit",
+      "animeedit",
+      "transitionedit"
+    ],
+    "published_at": "2026-11-20T19:00:00Z",
+    "discovered_at": "2026-12-15T05:04:34Z",
+    "local_media_path": null,
+    "media_sha256": null,
+    "provenance": {
+      "source_provider": "manual_reference_submission",
+      "acquisition_mode": "metadata_only",
+      "permission_status": "metadata_only",
+      "permission_reason": "Media download requires explicit authorization (license, owner consent, or approved research grant); falling back to metadata_only.",
+      "license_notes": "",
+      "retrieved_at": "2026-12-15T05:04:34Z"
+    }
+  }
+}

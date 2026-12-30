@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "categories": {
+    "cinematic_movie_edits": {
+      "label": "A. Cinematic movie edits",
+      "queries": [
+        "Cinematic movie edits",
+        "Best movie edits",
+        "Movie scene edits",
+        "Hollywood cinematic edits",
+        "Movie trailer edits",
+        "Emotional movie edits",
+        "Movie storytelling edits",
+        "Character transformation edits"
+      ]
+    },
+    "character_focused_edits": {
+      "label": "B. Character-focused edits",
+      "queries": [
+        "Villain edits",
+        "Hero edits",
+        "Antihero edits",
+        "Character development edits",
+        "Powerful movie moments",
+        "Iconic movie characters",
+        "Character introduction edits",
+        "Character downfall edits"
+      ]
+    },
+    "editing_techniques": {
+      "label": "C. Editing techniques",
+      "queries": [
+        "Velocity edits",
+        "Beat sync edits",
+        "Smooth transition edits",
+        "Hard cut edits",
+        "Flash transitions",
+        "Speed ramp edits",
+        "Masking transitions",
+        "Match cuts",
+        "Cinematic color grading",
+        "Sound design edits",
+        "Slow motion edits"
+      ]
+    },
+    "music_specific_edits": {
+      "label": "D. Music-specific edits",
+      "queries": [
+        "Phonk movie edits",
+        "Hardtekk movie edits",
+        "Dark cinematic edits",
+        "Emotional music edits",
+        "Orchestral movie edits",
+        "Electronic cinematic edits",
+        "Bass-synchronized edits",
+        "Music-driven storytelling"
+      ]
+    },
+    "narrative_driven_edits": {
+      "label": "E. Narrative-driven edits",
+      "queries": [
+        "Movie edits with storytelling",
+        "Emotional character arcs",
+        "Revenge edits",
+        "Redemption edits",
+        "Tragic character edits",
+        "Rise and fall edits",
+        "Transformation sequences",
+        "Epic battle storytelling"
+      ]
+    }
+  }
+}

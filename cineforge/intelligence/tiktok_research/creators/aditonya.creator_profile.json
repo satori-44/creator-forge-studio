@@ -1,0 +1,35 @@
+{
+  "creator_id": "6822973263813133317",
+  "username": "aditonya",
+  "display_name": "ADITONYA",
+  "bio": "AE🔥\nABOUT ADS IN IG👇",
+  "profile_url": "https://www.tiktok.com/@aditonya",
+  "follower_count": 7305377,
+  "published_video_count": 5434,
+  "total_likes": 630835091,
+  "editing_niches": [
+    "cinematic_movie_edits"
+  ],
+  "recurring_techniques": [],
+  "distinctive_style": null,
+  "storytelling_characteristics": null,
+  "music_preferences": [],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [
+    "ttref_1dff144fab21",
+    "ttref_8232877cfa4e",
+    "ttref_84d9746069ea",
+    "ttref_8a7b545be8e7",
+    "ttref_8aee8e080061",
+    "ttref_97e9d49b2dfe",
+    "ttref_ab7dc8946019",
+    "ttref_b5e9078574e4",
+    "ttref_cba2e153afa2",
+    "ttref_fd34190c3503"
+  ],
+  "consistency_score": null,
+  "research_notes": "User-supplied elite TikTok editor shortlist; verified live via api-anything getProfile.",
+  "missing_fields": [],
+  "observed_at": "2026-12-15T07:14:30Z",
+  "source_provider": "api_anything_tiktok"
+}

@@ -1,0 +1,36 @@
+{
+  "entity_id": "cr_vesper_frames",
+  "category": "creators",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "715d1f4d301bd84aa46e7dee82ecdf814455df994713a813fbc04182baa85e20",
+  "data": {
+    "creator_id": "cr_vesper_frames",
+    "platform": "tiktok",
+    "username": "vesper.frames",
+    "display_name": "Vesper Frames",
+    "profile_url": "https://www.tiktok.com/@vesper.frames",
+    "bio": "Emotional storytelling & trailer pacing",
+    "follower_count": 62000,
+    "niches": [
+      "emotional movie edits",
+      "experimental editing",
+      "storytelling edits"
+    ],
+    "known_video_ids": [
+      "vid_exc_002",
+      "vid_exp_008",
+      "vid_ord_005"
+    ],
+    "recurring_style_tags": [
+      "pacing-contrast",
+      "emotional-payoff",
+      "match-cut"
+    ],
+    "consistency_score": 74.9,
+    "creator_rank": 2,
+    "evidence_appearances": 131,
+    "observation_date": "2026-12-15T05:04:34Z",
+    "source_provider": "manual_reference_submission"
+  }
+}

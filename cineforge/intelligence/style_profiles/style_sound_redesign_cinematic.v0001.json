@@ -1,0 +1,33 @@
+{
+  "entity_id": "style_sound_redesign_cinematic",
+  "category": "style_profiles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "e0be26da51c282038c9d67416c7958603071f5143f30f519b5ae423b0641b375",
+  "data": {
+    "profile_id": "style_sound_redesign_cinematic",
+    "name": "Sound-Design & Atmospheric Realism Architecture",
+    "dominant_signal": "Physical immersion and visual restraint",
+    "verified_creators": [
+      "@vulpezedits2",
+      "@niklaschristl",
+      "Forrain"
+    ],
+    "typical_duration_sec": [
+      25,
+      109
+    ],
+    "music_genres": [
+      "ambient",
+      "cinematic_score",
+      "sfx_hybrid"
+    ],
+    "core_principles": [
+      "CF-SD-001",
+      "CF-SD-002",
+      "CF-EM-002",
+      "CF-VD-001"
+    ],
+    "observed_at": "2026-12-15T06:49:37Z"
+  }
+}

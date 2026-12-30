@@ -1,0 +1,38 @@
+{
+  "entity_id": "vid_wk_007",
+  "category": "reference_catalog",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "7ec56d10cf42aa38842e426e049d74272ad381c0906fc51ae195eaaa69c71e03",
+  "data": {
+    "video_id": "vid_wk_007",
+    "creator_id": "cr_flash_spam",
+    "platform": "tiktok",
+    "source_url": "https://www.tiktok.com/@flash.spam.edits/video/7400000007",
+    "title": "Random Villain Clips — Hardtekk Flash",
+    "description": "Disconnected clips, off-beat transitions, abrupt cutoff.",
+    "niche": "hardtekk edits",
+    "cohort": "weak",
+    "duration_seconds": 9.5,
+    "music_title": "Tekk Overdrive",
+    "music_genre": "hardtekk",
+    "sound_id": "snd_tekk_overdrive",
+    "source_movie": "Mixed",
+    "hashtags": [
+      "hardtekk",
+      "villainedit"
+    ],
+    "published_at": "2026-11-19T16:00:00Z",
+    "discovered_at": "2026-12-15T05:04:34Z",
+    "local_media_path": null,
+    "media_sha256": null,
+    "provenance": {
+      "source_provider": "manual_reference_submission",
+      "acquisition_mode": "metadata_only",
+      "permission_status": "metadata_only",
+      "permission_reason": "Media download requires explicit authorization (license, owner consent, or approved research grant); falling back to metadata_only.",
+      "license_notes": "",
+      "retrieved_at": "2026-12-15T05:04:34Z"
+    }
+  }
+}

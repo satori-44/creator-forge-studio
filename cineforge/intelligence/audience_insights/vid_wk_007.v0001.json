@@ -1,0 +1,92 @@
+{
+  "entity_id": "vid_wk_007",
+  "category": "audience_insights",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:35Z",
+  "content_sha256": "74eb14a55c663f5b4bf9be259833f2d4b1abd06f485087a6d464f392e2983f76",
+  "data": {
+    "analysis_id": "aud_32c4345ba58f",
+    "video_id": "vid_wk_007",
+    "analyzed_at": "2026-12-15T05:04:34Z",
+    "source_provider": "user_comment_export",
+    "sample_size": 2,
+    "meaningful_comment_count": 2,
+    "filtered_low_signal_count": 0,
+    "sarcasm_flagged_count": 0,
+    "pii_scrubbed": true,
+    "dimensions": {
+      "emotional_response": {},
+      "creative_appreciation": {
+        "transition_quality": 1,
+        "storytelling": 1
+      },
+      "narrative_response": {},
+      "audience_behavior_signals": {},
+      "negative_feedback": {
+        "excessive_effects": 1,
+        "unnatural_transitions": 1,
+        "confusing_narrative": 1,
+        "poor_synchronization": 1
+      }
+    },
+    "technique_specific_praise_ratio": 1.0,
+    "repeated_observations": [
+      {
+        "label": "transition_quality",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c18"
+        ]
+      },
+      {
+        "label": "storytelling",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c19"
+        ]
+      },
+      {
+        "label": "excessive_effects",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c18"
+        ]
+      },
+      {
+        "label": "unnatural_transitions",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c18"
+        ]
+      },
+      {
+        "label": "confusing_narrative",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c19"
+        ]
+      },
+      {
+        "label": "poor_synchronization",
+        "count": 1,
+        "dimension": "negative_feedback",
+        "example_comment_ids": [
+          "c19"
+        ]
+      }
+    ],
+    "contradictory_responses": [
+      "Mixed viewer reception: 2 creative appreciation signals alongside 4 negative feedback signals."
+    ],
+    "caveats": [
+      "Comments represent self-selected vocal viewers, not universal audience sentiment.",
+      "Fandom attachment, meme repetition, and comment-ranking bias may inflate positive counts.",
+      "Small sample size (n=2): treat audience signals as directional evidence only."
+    ]
+  }
+}

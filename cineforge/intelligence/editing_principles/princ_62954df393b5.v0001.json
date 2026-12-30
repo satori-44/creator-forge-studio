@@ -1,0 +1,54 @@
+{
+  "entity_id": "princ_62954df393b5",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "800237543d77fdee83ed20b60790c03db7e4476409f936c7dac17ebc7e4312c3",
+  "data": {
+    "principle_id": "princ_62954df393b5",
+    "version": 1,
+    "title": "Apply High-Energy Micro-Cut Burst Under Supporting Narrative Conditions",
+    "technique": "Cluster three or more short shots (<=0.65s) during peak musical or action intensity.",
+    "purpose": "Leverage high-energy micro-cut burst to reinforce narrative and audiovisual impact.",
+    "when_appropriate": "When edit style aligns with pacing_and_rhythm and source footage supports clean execution.",
+    "when_to_avoid": "Avoid mechanical overuse when music structure or narrative clarity conflicts with the technique.",
+    "musical_conditions": "Musical phrasing supports rhythmic or dynamic emphasis.",
+    "storytelling_conditions": "Scene progression benefits from heightened pacing or emotional focus.",
+    "visual_conditions": "Clean framing and shot continuity support the visual cue.",
+    "supporting_audience_responses": [
+      "creative_appreciation:beat_synchronization (n=3)",
+      "audience_behavior_signals:replay_intention (n=3)",
+      "narrative_response:emotional_payoff (n=3)",
+      "emotional_response:admiration (n=2)",
+      "emotional_response:satisfaction (n=2)"
+    ],
+    "observed_exceptions": [
+      "Audience negative feedback observed alongside pattern: poor_pacing (n=1)."
+    ],
+    "test_protocol": "Run blind A/B benchmark test applying vs omitting High-Energy Micro-Cut Burst on unseen movie-music pairs.",
+    "source_pattern_ids": [
+      "pat_ac0450eb38fe"
+    ],
+    "supporting_video_ids": [
+      "vid_emg_003",
+      "vid_exc_001",
+      "vid_exc_002",
+      "vid_exp_008"
+    ],
+    "independent_creator_count": 3,
+    "scope": "universal",
+    "validation_stage": "VERSIONED_KNOWLEDGE",
+    "benchmark_summary": {
+      "benchmark_run_id": "bench_802b1904ca45",
+      "passed": true,
+      "storytelling_delta": 0.28,
+      "music_sync_delta": 0.12,
+      "shot_selection_delta": 0.26,
+      "human_preference_win_rate": 0.92,
+      "cross_genre_pass_rate": 1.0,
+      "regressions_detected": []
+    },
+    "created_at": "2026-12-15T05:04:34Z",
+    "updated_at": "2026-12-15T05:04:34Z"
+  }
+}

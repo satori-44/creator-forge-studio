@@ -1,0 +1,551 @@
+{
+  "session_id": "ttsess_381bfa05a55c",
+  "started_at": "2026-12-15T06:40:57Z",
+  "completed_at": "2026-12-15T06:43:09Z",
+  "library_root": "cineforge\\intelligence\\tiktok_research",
+  "1_newly_discovered_videos": [],
+  "2_newly_discovered_creators": [
+    {
+      "creator_id": "6930013273774228485",
+      "username": "bymaximise",
+      "display_name": "Maximise",
+      "bio": "optimise your life, maximise your potential.",
+      "profile_url": "https://www.tiktok.com/@bymaximise",
+      "follower_count": 125950,
+      "published_video_count": 218,
+      "total_likes": 3840568,
+      "editing_niches": [],
+      "recurring_techniques": [],
+      "distinctive_style": null,
+      "storytelling_characteristics": null,
+      "music_preferences": [],
+      "typical_audience_reactions": [],
+      "reference_video_ids": [],
+      "consistency_score": null,
+      "research_notes": "Discovered via read-only api-anything public profile lookup.",
+      "missing_fields": [],
+      "observed_at": "2026-12-15T06:42:43Z",
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "creator_id": "6915154177627014150",
+      "username": "captainevenn",
+      "display_name": "even",
+      "bio": "",
+      "profile_url": "https://www.tiktok.com/@captainevenn",
+      "follower_count": 19227,
+      "published_video_count": 75,
+      "total_likes": 2538708,
+      "editing_niches": [],
+      "recurring_techniques": [],
+      "distinctive_style": null,
+      "storytelling_characteristics": null,
+      "music_preferences": [],
+      "typical_audience_reactions": [],
+      "reference_video_ids": [],
+      "consistency_score": null,
+      "research_notes": "Discovered via read-only api-anything public profile lookup.",
+      "missing_fields": [
+        "bio"
+      ],
+      "observed_at": "2026-12-15T06:42:51Z",
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "creator_id": "134109892344238080",
+      "username": "niklaschristl",
+      "display_name": "Niklas Christl",
+      "bio": "Full videos on Youtube! ☝🏽 (350K Subs)\nFilmmaking, FPV, Self-Development 🎬",
+      "profile_url": "https://www.tiktok.com/@niklaschristl",
+      "follower_count": 8683,
+      "published_video_count": 12,
+      "total_likes": 71545,
+      "editing_niches": [],
+      "recurring_techniques": [],
+      "distinctive_style": null,
+      "storytelling_characteristics": null,
+      "music_preferences": [],
+      "typical_audience_reactions": [],
+      "reference_video_ids": [],
+      "consistency_score": null,
+      "research_notes": "Discovered via read-only api-anything public profile lookup.",
+      "missing_fields": [],
+      "observed_at": "2026-12-15T06:42:57Z",
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "creator_id": "7140248325798511622",
+      "username": "rdylt09",
+      "display_name": "rdylt09",
+      "bio": "After Effects Editor \nHelped over 120.000 editors ✅\nLearn from me 👇",
+      "profile_url": "https://www.tiktok.com/@rdylt09",
+      "follower_count": 84206,
+      "published_video_count": 136,
+      "total_likes": 3305764,
+      "editing_niches": [],
+      "recurring_techniques": [],
+      "distinctive_style": null,
+      "storytelling_characteristics": null,
+      "music_preferences": [],
+      "typical_audience_reactions": [],
+      "reference_video_ids": [],
+      "consistency_score": null,
+      "research_notes": "Discovered via read-only api-anything public profile lookup.",
+      "missing_fields": [],
+      "observed_at": "2026-12-15T06:43:03Z",
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "creator_id": "15835309",
+      "username": "trago",
+      "display_name": "trago",
+      "bio": "",
+      "profile_url": "https://www.tiktok.com/@trago",
+      "follower_count": 9,
+      "published_video_count": 0,
+      "total_likes": 0,
+      "editing_niches": [],
+      "recurring_techniques": [],
+      "distinctive_style": null,
+      "storytelling_characteristics": null,
+      "music_preferences": [],
+      "typical_audience_reactions": [],
+      "reference_video_ids": [],
+      "consistency_score": null,
+      "research_notes": "Discovered via read-only api-anything public profile lookup.",
+      "missing_fields": [
+        "bio"
+      ],
+      "observed_at": "2026-12-15T06:43:09Z",
+      "source_provider": "api_anything_tiktok"
+    }
+  ],
+  "3_highest_ranked_references": [
+    {
+      "reference_id": "ttref_a1084aa51385",
+      "platform_video_id": "7609060565100530966",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7609060565100530966",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "Female Friendship in tv & movies🍿🎥 #friends #femalefriendship #friendship #girlhood #girls ",
+      "hashtags": [
+        "friends",
+        "femalefriendship",
+        "friendship",
+        "girlhood",
+        "girls"
+      ],
+      "source_movie": null,
+      "soundtrack": "audio originale",
+      "duration": 33.0,
+      "published_at": "2026-02-20T21:21:12Z",
+      "discovered_at": "2026-12-15T06:26:43Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:26:43Z",
+        "video_age_days": 297.38,
+        "views": 1800000,
+        "likes": 304000,
+        "comments": 263,
+        "shares": 59100,
+        "saves": 18839,
+        "relative_engagement_rate": 0.21233,
+        "share_rate": 0.03283,
+        "comment_rate": 0.00015,
+        "views_to_followers_ratio": 96.015
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "emotional_payoff",
+      "performance_tier": "exceptional",
+      "preliminary_score": 62.02,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [
+        "source_movie"
+      ],
+      "verified_facts": {
+        "platform_video_id": "7609060565100530966",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:26:43Z",
+        "raw_counts": {
+          "views": 1800000,
+          "likes": 304000,
+          "comments": 263,
+          "shares": 59100,
+          "saves": 18839
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 62.02,
+        "performance_tier": "exceptional",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "emotional_payoff",
+        "inferred_source_movie": null
+      },
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "reference_id": "ttref_05e74e499683",
+      "platform_video_id": "7706582028216585505",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7706582028216585505",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "The Timeless beauty of Christmas in Disney movies✨🎥🍿🎄 #disney #olddisney #christmas #disneylove #snow ",
+      "hashtags": [
+        "disney",
+        "olddisney",
+        "christmas",
+        "disneylove",
+        "snow"
+      ],
+      "source_movie": null,
+      "soundtrack": "Have Yourself A Merry Little Christmas - Remastered 1999",
+      "duration": 55.0,
+      "published_at": "2026-11-10T16:34:23Z",
+      "discovered_at": "2026-12-15T06:25:31Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:25:31Z",
+        "video_age_days": 34.58,
+        "views": 239400,
+        "likes": 51100,
+        "comments": 169,
+        "shares": 5412,
+        "saves": 6068,
+        "relative_engagement_rate": 0.26211,
+        "share_rate": 0.02261,
+        "comment_rate": 0.00071,
+        "views_to_followers_ratio": 12.77
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "emotional_payoff",
+      "performance_tier": "exceptional",
+      "preliminary_score": 58.63,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [
+        "source_movie"
+      ],
+      "verified_facts": {
+        "platform_video_id": "7706582028216585505",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:25:31Z",
+        "raw_counts": {
+          "views": 239400,
+          "likes": 51100,
+          "comments": 169,
+          "shares": 5412,
+          "saves": 6068
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 58.63,
+        "performance_tier": "exceptional",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "emotional_payoff",
+        "inferred_source_movie": null
+      },
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "reference_id": "ttref_4500a1e2e2e8",
+      "platform_video_id": "7709166632634993952",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7709166632634993952",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "Why choose when you can be both🦇🍸 #007 #robertpattinson #jamesbond #batman #fyp ",
+      "hashtags": [
+        "007",
+        "robertpattinson",
+        "jamesbond",
+        "batman",
+        "fyp"
+      ],
+      "source_movie": "The Batman",
+      "soundtrack": "audio originale",
+      "duration": 35.0,
+      "published_at": "2026-11-17T15:43:57Z",
+      "discovered_at": "2026-12-15T06:40:23Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:40:23Z",
+        "video_age_days": 27.62,
+        "views": 272000,
+        "likes": 51100,
+        "comments": 134,
+        "shares": 5818,
+        "saves": 4648,
+        "relative_engagement_rate": 0.22684,
+        "share_rate": 0.02139,
+        "comment_rate": 0.00049,
+        "views_to_followers_ratio": 14.509
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "character_duality",
+      "performance_tier": "exceptional",
+      "preliminary_score": 57.5,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [],
+      "verified_facts": {
+        "platform_video_id": "7709166632634993952",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:40:23Z",
+        "raw_counts": {
+          "views": 272000,
+          "likes": 51100,
+          "comments": 134,
+          "shares": 5818,
+          "saves": 4648
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 57.5,
+        "performance_tier": "exceptional",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "character_duality",
+        "inferred_source_movie": "The Batman"
+      },
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "reference_id": "ttref_3798a771912f",
+      "platform_video_id": "7700866345151450388",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@veen.cc/video/7700866345151450388",
+      "creator_id": "captainevenn",
+      "creator_username": "captainevenn",
+      "caption": "greates villain of all time? #batman #joker #edit #fyp #villain ",
+      "hashtags": [
+        "batman",
+        "joker",
+        "edit",
+        "fyp",
+        "villain"
+      ],
+      "source_movie": "The Batman",
+      "soundtrack": "original sound",
+      "duration": 17.0,
+      "published_at": "2026-10-26T06:54:34Z",
+      "discovered_at": "2026-12-15T06:39:31Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:39:31Z",
+        "video_age_days": 49.99,
+        "views": 4500000,
+        "likes": 796800,
+        "comments": 5729,
+        "shares": 36100,
+        "saves": 108218,
+        "relative_engagement_rate": 0.21041,
+        "share_rate": 0.00802,
+        "comment_rate": 0.00127,
+        "views_to_followers_ratio": null
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "character_arc",
+      "performance_tier": "above_average",
+      "preliminary_score": 48.89,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [
+        "follower_count"
+      ],
+      "verified_facts": {
+        "platform_video_id": "7700866345151450388",
+        "author": "captainevenn",
+        "metrics_collected_at": "2026-12-15T06:39:31Z",
+        "raw_counts": {
+          "views": 4500000,
+          "likes": 796800,
+          "comments": 5729,
+          "shares": 36100,
+          "saves": 108218
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 48.89,
+        "performance_tier": "above_average",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "character_arc",
+        "inferred_source_movie": "The Batman"
+      },
+      "source_provider": "api_anything_tiktok"
+    },
+    {
+      "reference_id": "ttref_36495350c1ce",
+      "platform_video_id": "7679939404240112927",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@appleuser775372558/video/7679939404240112927",
+      "creator_id": "7592132123618231351",
+      "creator_username": "appleuser775372558",
+      "caption": "“Stay down, final warning” | Iron Man Edit ⭐️ | HARD-TEKK FOR WHAT (Slowed x Reverb) #edit #viraledit #viral #marvel #ironman ",
+      "hashtags": [
+        "edit",
+        "viraledit",
+        "viral",
+        "marvel",
+        "ironman"
+      ],
+      "source_movie": null,
+      "soundtrack": "original sound",
+      "duration": 17.0,
+      "published_at": "2026-08-30T21:27:30Z",
+      "discovered_at": "2026-12-15T06:40:16Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:40:16Z",
+        "video_age_days": 106.38,
+        "views": 601000,
+        "likes": 90500,
+        "comments": 1114,
+        "shares": 3269,
+        "saves": 14060,
+        "relative_engagement_rate": 0.18127,
+        "share_rate": 0.00544,
+        "comment_rate": 0.00185,
+        "views_to_followers_ratio": 483.119
+      },
+      "editing_category": "cinematic_movie_edits",
+      "storytelling_category": "general_cinematic_narrative",
+      "performance_tier": "above_average",
+      "preliminary_score": 45.39,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [
+        "source_movie"
+      ],
+      "verified_facts": {
+        "platform_video_id": "7679939404240112927",
+        "author": "appleuser775372558",
+        "metrics_collected_at": "2026-12-15T06:40:16Z",
+        "raw_counts": {
+          "views": 601000,
+          "likes": 90500,
+          "comments": 1114,
+          "shares": 3269,
+          "saves": 14060
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 45.39,
+        "performance_tier": "above_average",
+        "inferred_editing_category": "cinematic_movie_edits",
+        "inferred_storytelling_category": "general_cinematic_narrative",
+        "inferred_source_movie": null
+      },
+      "source_provider": "api_anything_tiktok"
+    }
+  ],
+  "4_average_performing_comparison_references": [
+    {
+      "reference_id": "ttref_cc2712184e93",
+      "platform_video_id": "7683259448147660064",
+      "platform": "tiktok",
+      "video_url": "https://www.tiktok.com/@valefilmscut/video/7683259448147660064",
+      "creator_id": "7047206487765107718",
+      "creator_username": "valefilmscut",
+      "caption": "The beauty of The Greatest Showman #thegreatestshowman #edit #movie #thisisme #musical ",
+      "hashtags": [
+        "thegreatestshowman",
+        "edit",
+        "movie",
+        "thisisme",
+        "musical"
+      ],
+      "source_movie": "The Greatest Showman",
+      "soundtrack": "This Is Me",
+      "duration": 41.0,
+      "published_at": "2026-09-08T20:10:45Z",
+      "discovered_at": "2026-12-15T06:25:05Z",
+      "metrics_snapshot": {
+        "collected_at": "2026-12-15T06:25:05Z",
+        "video_age_days": 97.43,
+        "views": 4500000,
+        "likes": 453100,
+        "comments": 578,
+        "shares": 30700,
+        "saves": 40695,
+        "relative_engagement_rate": 0.11668,
+        "share_rate": 0.00682,
+        "comment_rate": 0.00013,
+        "views_to_followers_ratio": 240.038
+      },
+      "editing_category": "musical_montage",
+      "storytelling_category": "general_cinematic_narrative",
+      "performance_tier": "average",
+      "preliminary_score": 37.85,
+      "acquisition_status": "metadata_only",
+      "download_permission_status": "metadata_only",
+      "local_file_path": null,
+      "media_sha256": null,
+      "analysis_status": "awaiting_media",
+      "missing_fields": [],
+      "verified_facts": {
+        "platform_video_id": "7683259448147660064",
+        "author": "valefilmscut",
+        "metrics_collected_at": "2026-12-15T06:25:05Z",
+        "raw_counts": {
+          "views": 4500000,
+          "likes": 453100,
+          "comments": 578,
+          "shares": 30700,
+          "saves": 40695
+        }
+      },
+      "estimates_and_analysis": {
+        "preliminary_score": 37.85,
+        "performance_tier": "average",
+        "inferred_editing_category": "musical_montage",
+        "inferred_storytelling_category": "general_cinematic_narrative",
+        "inferred_source_movie": "The Greatest Showman"
+      },
+      "source_provider": "api_anything_tiktok"
+    }
+  ],
+  "5_weak_performing_comparison_references": [],
+  "6_available_audience_insights": [],
+  "7_successfully_acquired_media": [],
+  "8_failed_or_restricted_acquisition_attempts": [],
+  "9_videos_awaiting_deeper_analysis": [
+    "ttref_05e74e499683",
+    "ttref_2850fcc781b8",
+    "ttref_36495350c1ce",
+    "ttref_3798a771912f",
+    "ttref_4500a1e2e2e8",
+    "ttref_a1084aa51385",
+    "ttref_cc2712184e93"
+  ],
+  "10_research_coverage_gaps": [
+    "Missing performance comparison tier: weak",
+    "Missing performance comparison tier: modest_reach_high_craft",
+    "Missing performance comparison tier: popular_simple_editing",
+    "Unsearched queries in A. Cinematic movie edits (7 remaining)",
+    "Unsearched queries in B. Character-focused edits (8 remaining)",
+    "Unsearched queries in C. Editing techniques (11 remaining)",
+    "Unsearched queries in D. Music-specific edits (8 remaining)",
+    "Unsearched queries in E. Narrative-driven edits (8 remaining)"
+  ],
+  "11_suggested_new_search_queries": [
+    "Best movie edits",
+    "Villain edits",
+    "Velocity edits",
+    "Phonk movie edits",
+    "Movie edits with storytelling",
+    "The Batman beat sync storytelling edit",
+    "Velocity speed ramp cinematic movie edit"
+  ]
+}

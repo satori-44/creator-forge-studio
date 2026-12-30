@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cineforge.ai/schemas/tiktok-acquisition-manifest.schema.json",
+  "title": "CINEFORGE TikTok Acquisition Manifest Entry",
+  "type": "object",
+  "required": [
+    "reference_id",
+    "source_url",
+    "acquisition_method",
+    "authorization_status",
+    "download_status",
+    "file_location",
+    "error_details",
+    "timestamp"
+  ],
+  "properties": {
+    "reference_id": { "type": "string", "minLength": 4 },
+    "source_url": { "type": "string", "pattern": "^(https?://|local://)" },
+    "acquisition_method": {
+      "type": "string",
+      "enum": ["api_anything", "tiktok_research_api", "tiktok_business_api", "yt_dlp", "supplied_local_file", "manual_submission"]
+    },
+    "authorization_status": {
+      "type": "string",
+      "enum": ["approved", "metadata_only", "denied", "unverified"]
+    },
+    "download_status": {
+      "type": "string",
+      "enum": ["downloaded", "skipped_not_authorized", "metadata_only", "failed", "duplicate_skipped"]
+    },
+    "file_location": { "type": ["string", "null"] },
+    "media_sha256": { "type": ["string", "null"] },
+    "error_details": { "type": ["string", "null"] },
+    "timestamp": { "type": "string", "minLength": 10 }
+  },
+  "additionalProperties": false
+}

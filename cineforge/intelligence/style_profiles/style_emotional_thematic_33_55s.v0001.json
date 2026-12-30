@@ -1,0 +1,33 @@
+{
+  "entity_id": "style_emotional_thematic_33_55s",
+  "category": "style_profiles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "ffc2192e9d1b9e59b9dc94722cd51e2ebbe09d0f15f954af24584af0ee447379",
+  "data": {
+    "profile_id": "style_emotional_thematic_33_55s",
+    "name": "Emotional Thematic & Share-Led Architecture (33s-55s)",
+    "dominant_signal": "High share rate (2.14%-3.28%) and deep engagement (16.9%-26.2%)",
+    "verified_creators": [
+      "@valefilmscut",
+      "Aplucalypse",
+      "The Meaning of Cinema"
+    ],
+    "typical_duration_sec": [
+      33,
+      55
+    ],
+    "music_genres": [
+      "emotional_vocal",
+      "orchestral",
+      "nostalgic_classic"
+    ],
+    "core_principles": [
+      "CF-ST-001",
+      "CF-VS-001",
+      "CF-EM-001",
+      "CF-MR-002"
+    ],
+    "observed_at": "2026-12-15T06:49:37Z"
+  }
+}

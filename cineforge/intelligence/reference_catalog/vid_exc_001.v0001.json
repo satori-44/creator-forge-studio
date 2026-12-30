@@ -1,0 +1,39 @@
+{
+  "entity_id": "vid_exc_001",
+  "category": "reference_catalog",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "c03f5f46e10569de134c6eafe2eacfac89b37dc8360b1c2ad65a3745c34d1f48",
+  "data": {
+    "video_id": "vid_exc_001",
+    "creator_id": "cr_kairo_cuts",
+    "platform": "tiktok",
+    "source_url": "https://www.tiktok.com/@kairo.cuts/video/7400000001",
+    "title": "Dune Paul Atreides — Dark Cinematic Edit",
+    "description": "Suspense buildup before the vision drop, mirrored gaze ending.",
+    "niche": "dark cinematic edits",
+    "cohort": "exceptional",
+    "duration_seconds": 14.0,
+    "music_title": "Shadow Pulse",
+    "music_genre": "dark_synthwave",
+    "sound_id": "snd_shadow_pulse",
+    "source_movie": "Dune: Part Two",
+    "hashtags": [
+      "cinematicedit",
+      "movieedit",
+      "darkcinematic"
+    ],
+    "published_at": "2026-11-10T18:00:00Z",
+    "discovered_at": "2026-12-15T05:04:34Z",
+    "local_media_path": null,
+    "media_sha256": null,
+    "provenance": {
+      "source_provider": "manual_reference_submission",
+      "acquisition_mode": "metadata_only",
+      "permission_status": "metadata_only",
+      "permission_reason": "Media download requires explicit authorization (license, owner consent, or approved research grant); falling back to metadata_only.",
+      "license_notes": "",
+      "retrieved_at": "2026-12-15T05:04:34Z"
+    }
+  }
+}

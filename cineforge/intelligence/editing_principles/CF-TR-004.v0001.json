@@ -1,0 +1,50 @@
+{
+  "entity_id": "CF-TR-004",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T09:01:00Z",
+  "content_sha256": "c83e7a8d78c8d82fa147b6226be054e6769390b0fb19f504217d4562f39967e2",
+  "data": {
+    "principle_id": "CF-TR-004",
+    "version": 1,
+    "title": "Single-Frame (0.033s) Impact Flash Pivot on Musical Drops",
+    "technique": "Insert a 1-2 frame (0.033s-0.050s) high-contrast flash cut precisely on a drop or transition pivot.",
+    "purpose": "Sharpen perceptual snap on musical release without cluttering surrounding shots.",
+    "when_appropriate": "Anime, VFX, superhero, and beat-drop impact pivots.",
+    "when_to_avoid": "Avoid in gentle acoustic, nostalgic, or photosensitive dramatic sequences.",
+    "musical_conditions": "Sharp transient bass drop or percussive hit.",
+    "storytelling_conditions": "Instant tonal shift or power reveal.",
+    "visual_conditions": "Clean high-contrast single frame bridging two distinct shots.",
+    "supporting_audience_responses": [
+      "Observed at 0.033s in @sae.tsh1 (158.7M), @twinko_vfx (13.9M), @slaxeditz (6.3M), @va1tedits (5.5M)"
+    ],
+    "observed_exceptions": [
+      "Avoid excessive rapid strobe flashes that trigger viewer fatigue."
+    ],
+    "test_protocol": "A/B test 1-frame drop pivot vs plain hard cut on unseen anime/action tracks.",
+    "source_pattern_ids": [
+      "pat_90mp4_single_frame_flash"
+    ],
+    "supporting_video_ids": [
+      "ttref_7514668019105139999",
+      "ttref_7601043083215523103",
+      "ttref_7630484140344790293",
+      "ttref_7667682433952730401"
+    ],
+    "independent_creator_count": 4,
+    "scope": "style_specific",
+    "validation_stage": "VERSIONED_KNOWLEDGE",
+    "benchmark_summary": {
+      "benchmark_run_id": "bench_b2ab82f80ae6",
+      "passed": true,
+      "storytelling_delta": 0.055,
+      "music_sync_delta": 0.126,
+      "shot_selection_delta": 0.059,
+      "human_preference_win_rate": 0.722,
+      "cross_genre_pass_rate": 1.0,
+      "regressions_detected": []
+    },
+    "created_at": "2026-12-15T09:01:00Z",
+    "updated_at": "2026-12-15T09:01:00Z"
+  }
+}

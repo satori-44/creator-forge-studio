@@ -1,0 +1,24 @@
+{
+  "entity_id": "archetype_slow_breath_vfx_sculptor",
+  "category": "style_profiles",
+  "version": 1,
+  "recorded_at": "2026-12-15T09:01:00Z",
+  "content_sha256": "d029103e1c7dfbc738ce4808df83e32dbee197bc75f5a3dd06222cad9f926c19",
+  "data": {
+    "profile_id": "archetype_slow_breath_vfx_sculptor",
+    "name": "Slow-Breath VFX Sculptor (20.4 cpm, 30s, 60fps, long shots)",
+    "verified_creators": [
+      "@twinko_vfx"
+    ],
+    "measured_medians": {
+      "cuts_per_min": 20.4,
+      "duration_sec": 30.0,
+      "median_shot_sec": 2.47,
+      "opening_sec": 4.53,
+      "ending_sec": 3.48,
+      "pacing_stddev_sec": 2.37,
+      "fps": 60
+    },
+    "observed_at": "2026-12-15T09:01:00Z"
+  }
+}

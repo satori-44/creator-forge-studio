@@ -1,0 +1,40 @@
+{
+  "entity_id": "CF-OJ-001",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "bfbd81d1dc2eec74b440f69b7f29d1753b2852ef81fbe6b6a6bfd91192a3ff72",
+  "data": {
+    "principle_id": "CF-OJ-001",
+    "version": 1,
+    "title": "Separate Craft Quality From Raw Popularity and Follower Count",
+    "technique": "Rank creators and edits using normalized engagement, share/save depth, and portfolio consistency rather than follower counts or raw views.",
+    "purpose": "Prevent CINEFORGE from learning bad habits from high-follower mediocrity or viral flukes.",
+    "when_appropriate": "Every discovery, ranking, and pattern extraction workflow.",
+    "when_to_avoid": "Do not discard viral outliers completely; analyze their reach separately from craft depth.",
+    "musical_conditions": "Universal across all music genres.",
+    "storytelling_conditions": "Universal across all storytelling categories.",
+    "visual_conditions": "Universal across all visual styles.",
+    "supporting_audience_responses": [
+      "@valefilmscut (18.7K followers) averages 187.8K likes/vid vs @bymaximise (126K followers) at 17.6K likes/vid; @appleuser775372558 (1.2K followers) reached 601K views"
+    ],
+    "observed_exceptions": [
+      "Very new videos (<3 days old) require longitudinal re-snapshots before ranking."
+    ],
+    "test_protocol": "Audit creator rankings against blind human craft evaluation across 10+ creators.",
+    "source_pattern_ids": [
+      "pat_foundational_craft_vs_popularity"
+    ],
+    "supporting_video_ids": [
+      "ttref_a1084aa51385",
+      "ttref_36495350c1ce",
+      "ttref_cc2712184e93"
+    ],
+    "independent_creator_count": 4,
+    "scope": "universal",
+    "validation_stage": "PROPOSED",
+    "benchmark_summary": null,
+    "created_at": "2026-12-15T06:49:37Z",
+    "updated_at": "2026-12-15T06:49:37Z"
+  }
+}

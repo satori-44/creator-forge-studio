@@ -1,0 +1,33 @@
+{
+  "entity_id": "style_kinetic_impact_14_17s",
+  "category": "style_profiles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "a3e0d0997eb743479994c3e3234d5c956e5d046345c56f69a44641422bdd923f",
+  "data": {
+    "profile_id": "style_kinetic_impact_14_17s",
+    "name": "Kinetic Impact & Save-Led Architecture (14s-17s)",
+    "dominant_signal": "High save-to-share ratio (3.0x-8.1x); replay & technical admiration",
+    "verified_creators": [
+      "@dxntvx",
+      "@captainevenn",
+      "@appleuser775372558"
+    ],
+    "typical_duration_sec": [
+      14,
+      17
+    ],
+    "music_genres": [
+      "hardtekk",
+      "phonk",
+      "dark_electronic"
+    ],
+    "core_principles": [
+      "CF-PA-001",
+      "CF-ST-002",
+      "CF-MR-001",
+      "CF-PA-003"
+    ],
+    "observed_at": "2026-12-15T06:49:37Z"
+  }
+}

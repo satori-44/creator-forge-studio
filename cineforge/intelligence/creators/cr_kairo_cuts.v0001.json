@@ -1,0 +1,34 @@
+{
+  "entity_id": "cr_kairo_cuts",
+  "category": "creators",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "16080d5394220ba3831e69453132ecda6a1972bea591b253b5ea62934cafd58f",
+  "data": {
+    "creator_id": "cr_kairo_cuts",
+    "platform": "tiktok",
+    "username": "kairo.cuts",
+    "display_name": "Kairo Cuts",
+    "profile_url": "https://www.tiktok.com/@kairo.cuts",
+    "bio": "Dark cinematic & character movie edits",
+    "follower_count": 148000,
+    "niches": [
+      "cinematic movie edits",
+      "dark cinematic edits"
+    ],
+    "known_video_ids": [
+      "vid_exc_001",
+      "vid_ord_004"
+    ],
+    "recurring_style_tags": [
+      "pre-drop-hold",
+      "dark-grading",
+      "character-motif"
+    ],
+    "consistency_score": 61.6,
+    "creator_rank": 3,
+    "evidence_appearances": 106,
+    "observation_date": "2026-12-15T05:04:34Z",
+    "source_provider": "manual_reference_submission"
+  }
+}

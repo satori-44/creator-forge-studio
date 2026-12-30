@@ -1,0 +1,54 @@
+{
+  "entity_id": "princ_08265715f021",
+  "category": "editing_principles",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:34Z",
+  "content_sha256": "8ca9d8b5f7069d69a3ecc0d2aee80713e73a6d792eccdf770e0b7a5fbcf568b5",
+  "data": {
+    "principle_id": "princ_08265715f021",
+    "version": 1,
+    "title": "Anchor Short Edits With Recurring Character Visual Motifs",
+    "technique": "Anchor short-form narratives with recurring character framing, gaze lines, or visual callbacks across opening and climax.",
+    "purpose": "Create narrative cohesion and emotional payoff inside a 15-45 second runtime.",
+    "when_appropriate": "Character, villain, hero, and emotional movie edits centered on transformation or conflict.",
+    "when_to_avoid": "Avoid forcing repetitive shots when the edit is a multi-film montage or pure aesthetic showcase.",
+    "musical_conditions": "Works across atmospheric, emotional, orchestral, and phonk tracks with clear structural callbacks.",
+    "storytelling_conditions": "Arc revolves around one character's internal shift or relationship.",
+    "visual_conditions": "Mirror framing, gaze direction, or color lighting between opening hook and final payoff shot.",
+    "supporting_audience_responses": [
+      "creative_appreciation:beat_synchronization (n=3)",
+      "audience_behavior_signals:replay_intention (n=3)",
+      "narrative_response:emotional_payoff (n=3)",
+      "emotional_response:admiration (n=2)",
+      "emotional_response:satisfaction (n=2)"
+    ],
+    "observed_exceptions": [
+      "Audience negative feedback observed alongside pattern: poor_pacing (n=1)."
+    ],
+    "test_protocol": "Evaluate storytelling clarity and emotional payoff ratings with vs without opening-to-ending character callbacks on unseen films.",
+    "source_pattern_ids": [
+      "pat_2b7bdab119ad"
+    ],
+    "supporting_video_ids": [
+      "vid_emg_003",
+      "vid_exc_001",
+      "vid_exc_002",
+      "vid_exp_008"
+    ],
+    "independent_creator_count": 3,
+    "scope": "universal",
+    "validation_stage": "VERSIONED_KNOWLEDGE",
+    "benchmark_summary": {
+      "benchmark_run_id": "bench_ea5dde042678",
+      "passed": true,
+      "storytelling_delta": 0.28,
+      "music_sync_delta": 0.12,
+      "shot_selection_delta": 0.15,
+      "human_preference_win_rate": 0.92,
+      "cross_genre_pass_rate": 1.0,
+      "regressions_detected": []
+    },
+    "created_at": "2026-12-15T05:04:34Z",
+    "updated_at": "2026-12-15T05:04:34Z"
+  }
+}

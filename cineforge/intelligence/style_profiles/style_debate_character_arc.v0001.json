@@ -1,0 +1,32 @@
+{
+  "entity_id": "style_debate_character_arc",
+  "category": "style_profiles",
+  "version": 1,
+  "recorded_at": "2026-12-15T06:49:37Z",
+  "content_sha256": "d15a156960a999c3cbf0dbbf81324edfc7d252900e0fe16ae3f07c52c9e8c859",
+  "data": {
+    "profile_id": "style_debate_character_arc",
+    "name": "Provocative Character Debate Architecture",
+    "dominant_signal": "High comment volume (5x-22x vs passive captions at matched views)",
+    "verified_creators": [
+      "@captainevenn",
+      "@rex.cuts",
+      "@jemartob"
+    ],
+    "typical_duration_sec": [
+      17,
+      35
+    ],
+    "music_genres": [
+      "dark_cinematic",
+      "phonk",
+      "dramatic_score"
+    ],
+    "core_principles": [
+      "CF-OJ-002",
+      "CF-VS-002",
+      "CF-ST-003"
+    ],
+    "observed_at": "2026-12-15T06:49:37Z"
+  }
+}

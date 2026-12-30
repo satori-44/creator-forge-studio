@@ -1,0 +1,110 @@
+{
+  "entity_id": "vid_emg_003",
+  "category": "audience_insights",
+  "version": 1,
+  "recorded_at": "2026-12-15T05:04:35Z",
+  "content_sha256": "228d81f6fd1c80dfb81aadee0c46e749a67156c96992860326b617e85e087388",
+  "data": {
+    "analysis_id": "aud_ad4e810e29fb",
+    "video_id": "vid_emg_003",
+    "analyzed_at": "2026-12-15T05:04:34Z",
+    "source_provider": "user_comment_export",
+    "sample_size": 3,
+    "meaningful_comment_count": 3,
+    "filtered_low_signal_count": 0,
+    "sarcasm_flagged_count": 0,
+    "pii_scrubbed": true,
+    "dimensions": {
+      "emotional_response": {
+        "admiration": 1,
+        "satisfaction": 1
+      },
+      "creative_appreciation": {
+        "beat_synchronization": 1,
+        "editing_quality": 1
+      },
+      "narrative_response": {
+        "character_attachment": 1,
+        "anticipation": 1
+      },
+      "audience_behavior_signals": {
+        "tutorial_request": 1,
+        "replay_intention": 1
+      },
+      "negative_feedback": {}
+    },
+    "technique_specific_praise_ratio": 0.5,
+    "repeated_observations": [
+      {
+        "label": "admiration",
+        "count": 1,
+        "dimension": "emotional_response",
+        "example_comment_ids": [
+          "c11"
+        ]
+      },
+      {
+        "label": "satisfaction",
+        "count": 1,
+        "dimension": "emotional_response",
+        "example_comment_ids": [
+          "c12"
+        ]
+      },
+      {
+        "label": "beat_synchronization",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c10"
+        ]
+      },
+      {
+        "label": "editing_quality",
+        "count": 1,
+        "dimension": "creative_appreciation",
+        "example_comment_ids": [
+          "c11"
+        ]
+      },
+      {
+        "label": "character_attachment",
+        "count": 1,
+        "dimension": "narrative_response",
+        "example_comment_ids": [
+          "c12"
+        ]
+      },
+      {
+        "label": "anticipation",
+        "count": 1,
+        "dimension": "narrative_response",
+        "example_comment_ids": [
+          "c12"
+        ]
+      },
+      {
+        "label": "tutorial_request",
+        "count": 1,
+        "dimension": "audience_behavior_signals",
+        "example_comment_ids": [
+          "c10"
+        ]
+      },
+      {
+        "label": "replay_intention",
+        "count": 1,
+        "dimension": "audience_behavior_signals",
+        "example_comment_ids": [
+          "c11"
+        ]
+      }
+    ],
+    "contradictory_responses": [],
+    "caveats": [
+      "Comments represent self-selected vocal viewers, not universal audience sentiment.",
+      "Fandom attachment, meme repetition, and comment-ranking bias may inflate positive counts.",
+      "Small sample size (n=3): treat audience signals as directional evidence only."
+    ]
+  }
+}

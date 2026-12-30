@@ -1,0 +1,51 @@
+{
+  "video_id": "7709166632634993952",
+  "creator_id": "valefilmscut",
+  "username": "valefilmscut",
+  "display_name": "vale🍒",
+  "platform": "tiktok",
+  "source_url": "https://www.tiktok.com/@valefilmscut/video/7709166632634993952",
+  "title": "Why choose when you can be both🦇🍸 #007 #robertpattinson #jamesbond #batman #fyp ",
+  "description": "Why choose when you can be both🦇🍸 #007 #robertpattinson #jamesbond #batman #fyp ",
+  "duration_seconds": 35.0,
+  "music_title": "audio originale",
+  "hashtags": [
+    "007",
+    "robertpattinson",
+    "jamesbond",
+    "batman",
+    "fyp"
+  ],
+  "metrics": {
+    "views": 272000,
+    "likes": 51100,
+    "comments": 134,
+    "shares": 5818,
+    "saves": 4648
+  },
+  "source_provider": "api_anything_tiktok",
+  "raw": {
+    "videoId": "7709166632634993952",
+    "caption": "Why choose when you can be both🦇🍸 #007 #robertpattinson #jamesbond #batman #fyp ",
+    "createTime": "1794930237",
+    "author": "valefilmscut",
+    "authorName": "vale🍒",
+    "durationSec": 35,
+    "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o804jHiIVQMPIRGx7DfFE3XEQZDEifA7UgfjHN~tplv-tiktokx-origin.image?dr=14575&x-expires=1797487200&x-signature=5osEWNXXvLuE8jaU8UbRgz6HObo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+    "plays": "272000",
+    "likes": "51100",
+    "comments": "134",
+    "shares": "5818",
+    "saves": "4648",
+    "hashtags": [
+      "007",
+      "robertpattinson",
+      "jamesbond",
+      "batman",
+      "fyp"
+    ],
+    "music": "audio originale",
+    "musicAuthor": "vale🍒",
+    "location": "IT"
+  }
+}

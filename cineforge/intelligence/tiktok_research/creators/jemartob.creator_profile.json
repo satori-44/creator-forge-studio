@@ -1,0 +1,26 @@
+{
+  "creator_id": "6930674473252439046",
+  "username": "jemartob",
+  "display_name": "Marto",
+  "bio": "Ads ➡️ DM Insta\n🇨🇴👑",
+  "profile_url": "https://www.tiktok.com/@jemartob",
+  "follower_count": 1339129,
+  "published_video_count": 180,
+  "total_likes": 72406966,
+  "editing_niches": [
+    "cinematic_movie_edits"
+  ],
+  "recurring_techniques": [
+    "after_effects_4k_cc"
+  ],
+  "distinctive_style": "4K After Effects dark cinematic character edits",
+  "storytelling_characteristics": null,
+  "music_preferences": [],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [],
+  "consistency_score": null,
+  "research_notes": "Discovered via cross-platform YouTube editor description and verified live via api-anything TikTok getProfile.",
+  "missing_fields": [],
+  "observed_at": "2026-12-15T06:46:14Z",
+  "source_provider": "api_anything_tiktok"
+}

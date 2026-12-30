@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/config.json
+data/media/*
+data/studio_pipeline/
+!data/media/.gitkeep

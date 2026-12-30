@@ -1,0 +1,35 @@
+{
+  "creator_id": "7437234330900415534",
+  "username": "sae.tsh1",
+  "display_name": "satosh1",
+  "bio": "• Anime Edits •",
+  "profile_url": "https://www.tiktok.com/@sae.tsh1",
+  "follower_count": 277572,
+  "published_video_count": 30,
+  "total_likes": 18974955,
+  "editing_niches": [
+    "cinematic_movie_edits"
+  ],
+  "recurring_techniques": [],
+  "distinctive_style": null,
+  "storytelling_characteristics": null,
+  "music_preferences": [],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [
+    "ttref_3958397d5bd9",
+    "ttref_65d12a2354bd",
+    "ttref_81b62d8472b6",
+    "ttref_967b9a152124",
+    "ttref_c9dc457ba53e",
+    "ttref_d4070439a9a9",
+    "ttref_db2106d76c75",
+    "ttref_e6f5768975f0",
+    "ttref_e9cf6624e756",
+    "ttref_f8c5d10acd08"
+  ],
+  "consistency_score": null,
+  "research_notes": "User-supplied elite TikTok editor shortlist; verified live via api-anything getProfile.",
+  "missing_fields": [],
+  "observed_at": "2026-12-15T07:15:24Z",
+  "source_provider": "api_anything_tiktok"
+}

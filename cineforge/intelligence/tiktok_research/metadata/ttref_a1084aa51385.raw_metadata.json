@@ -1,0 +1,51 @@
+{
+  "video_id": "7609060565100530966",
+  "creator_id": "valefilmscut",
+  "username": "valefilmscut",
+  "display_name": "vale🍒",
+  "platform": "tiktok",
+  "source_url": "https://www.tiktok.com/@valefilmscut/video/7609060565100530966",
+  "title": "Female Friendship in tv & movies🍿🎥 #friends #femalefriendship #friendship #girlhood #girls ",
+  "description": "Female Friendship in tv & movies🍿🎥 #friends #femalefriendship #friendship #girlhood #girls ",
+  "duration_seconds": 33.0,
+  "music_title": "audio originale",
+  "hashtags": [
+    "friends",
+    "femalefriendship",
+    "friendship",
+    "girlhood",
+    "girls"
+  ],
+  "metrics": {
+    "views": 1800000,
+    "likes": 304000,
+    "comments": 263,
+    "shares": 59100,
+    "saves": 18839
+  },
+  "source_provider": "api_anything_tiktok",
+  "raw": {
+    "videoId": "7609060565100530966",
+    "caption": "Female Friendship in tv & movies🍿🎥 #friends #femalefriendship #friendship #girlhood #girls ",
+    "createTime": "1771622472",
+    "author": "valefilmscut",
+    "authorName": "vale🍒",
+    "durationSec": 33,
+    "cover": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUEiECaPkTWFY7J2RiI0BmPZBAYsiRBa01ZjI~tplv-tiktokx-origin.image?dr=14575&x-expires=1797487200&x-signature=K88h123GZx4EhUcOCBRwLEJ%2FIZE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+    "plays": "1800000",
+    "likes": "304000",
+    "comments": "263",
+    "shares": "59100",
+    "saves": "18839",
+    "hashtags": [
+      "friends",
+      "femalefriendship",
+      "friendship",
+      "girlhood",
+      "girls"
+    ],
+    "music": "audio originale",
+    "musicAuthor": "vale🍒",
+    "location": "IT"
+  }
+}

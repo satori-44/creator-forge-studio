@@ -1,0 +1,28 @@
+{
+  "creator_id": "7592132123618231351",
+  "username": "appleuser775372558",
+  "display_name": "Verzt",
+  "bio": "Okay",
+  "profile_url": "https://www.tiktok.com/@appleuser775372558",
+  "follower_count": 1244,
+  "published_video_count": 64,
+  "total_likes": 327637,
+  "editing_niches": [
+    "cinematic_movie_edits"
+  ],
+  "recurring_techniques": [],
+  "distinctive_style": null,
+  "storytelling_characteristics": null,
+  "music_preferences": [
+    "original sound"
+  ],
+  "typical_audience_reactions": [],
+  "reference_video_ids": [
+    "ttref_36495350c1ce"
+  ],
+  "consistency_score": null,
+  "research_notes": "Discovered via read-only api-anything public profile lookup.",
+  "missing_fields": [],
+  "observed_at": "2026-12-15T06:38:40Z",
+  "source_provider": "api_anything_tiktok"
+}
